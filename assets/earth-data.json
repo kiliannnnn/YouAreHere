@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-11-27",
+    "updated": "2026-11-28",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-11-27T15:08:31.888Z",
-    "count": 8230235777,
+    "asOf": "2026-11-28T14:14:20.982Z",
+    "count": 8230427020,
     "perSecond": 2.3
   },
   "climate": [
@@ -58,6 +58,16 @@
     }
   ],
   "events": [
+    {
+      "id": "usgs-us6000ue3p",
+      "type": "earthquake",
+      "name": "M6.7 earthquake",
+      "place": "Yelizovo, Russia",
+      "lat": 53.7187,
+      "lon": 158.0792,
+      "severity": 4,
+      "date": "2026-11-28"
+    },
     {
       "id": "eonet-EONET_26661",
       "type": "wildfire",
@@ -209,104 +219,94 @@
       "date": "2026-11-09"
     },
     {
-      "id": "usgs-us6000udq5",
+      "id": "usgs-us6000ue1h",
       "type": "earthquake",
-      "name": "M5.7 earthquake",
-      "place": "Revilla Gigedo Islands region",
-      "lat": 19.8135,
-      "lon": -109.2958,
+      "name": "M5.2 earthquake",
+      "place": "San Antonio de los Cobres, Argentina",
+      "lat": -24.299,
+      "lon": -67.2363,
       "severity": 2,
-      "date": "2026-11-26"
+      "date": "2026-11-28"
     },
     {
-      "id": "eonet-EONET_26463",
-      "type": "cyclone",
-      "name": "Tropical Cyclone Xavier",
-      "place": "",
-      "lat": -11.8,
-      "lon": -168.8,
-      "severity": 2,
-      "date": "2026-11-23"
-    },
-    {
-      "id": "usgs-us6000udt9",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Auki, Solomon Islands",
-      "lat": -9.5793,
-      "lon": 161.2358,
-      "severity": 1,
-      "date": "2026-11-27"
-    },
-    {
-      "id": "usgs-us6000udtu",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "Sola, Vanuatu",
-      "lat": -14.6253,
-      "lon": 167.8571,
-      "severity": 1,
-      "date": "2026-11-27"
-    },
-    {
-      "id": "usgs-us6000udu6",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Tobelo, Indonesia",
-      "lat": 2.0437,
-      "lon": 126.6462,
-      "severity": 1,
-      "date": "2026-11-27"
-    },
-    {
-      "id": "usgs-us6000udua",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "Off the coast of Aisen, Chile",
-      "lat": -44.568,
-      "lon": -79.7614,
-      "severity": 1,
-      "date": "2026-11-27"
-    },
-    {
-      "id": "usgs-us6000udw4",
+      "id": "usgs-us6000ue1a",
       "type": "earthquake",
       "name": "M4.8 earthquake",
-      "place": "Vilyuchinsk, Russia",
-      "lat": 51.3928,
-      "lon": 159.3662,
+      "place": "Hicks Bay, New Zealand",
+      "lat": -36.0927,
+      "lon": 178.3785,
       "severity": 1,
-      "date": "2026-11-27"
+      "date": "2026-11-28"
     },
     {
-      "id": "usgs-us6000udwh",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Neiafu, Tonga",
-      "lat": -18.3294,
-      "lon": -175.1805,
-      "severity": 1,
-      "date": "2026-11-27"
-    },
-    {
-      "id": "usgs-us6000udqa",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Sarangani, Philippines",
-      "lat": 4.6618,
-      "lon": 125.9086,
-      "severity": 1,
-      "date": "2026-11-26"
-    },
-    {
-      "id": "usgs-us6000udry",
+      "id": "usgs-us6000ue1b",
       "type": "earthquake",
       "name": "M5.1 earthquake",
-      "place": "Bonin Islands, Japan region",
-      "lat": 28.3661,
-      "lon": 141.2639,
+      "place": "Phôngsali, Laos",
+      "lat": 22.2546,
+      "lon": 101.7463,
       "severity": 1,
-      "date": "2026-11-26"
+      "date": "2026-11-28"
+    },
+    {
+      "id": "usgs-us6000ue1d",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Bitung, Indonesia",
+      "lat": 2.2665,
+      "lon": 125.9667,
+      "severity": 1,
+      "date": "2026-11-28"
+    },
+    {
+      "id": "usgs-us6000ue1k",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Cuya, Chile",
+      "lat": -18.945,
+      "lon": -70.2869,
+      "severity": 1,
+      "date": "2026-11-28"
+    },
+    {
+      "id": "usgs-us6000ue2z",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Banda Aceh, Indonesia",
+      "lat": 4.7979,
+      "lon": 94.1555,
+      "severity": 1,
+      "date": "2026-11-28"
+    },
+    {
+      "id": "usgs-us6000ue32",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Neiafu, Tonga",
+      "lat": -18.5231,
+      "lon": -172.7339,
+      "severity": 1,
+      "date": "2026-11-28"
+    },
+    {
+      "id": "usgs-us6000ue3f",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Tobelo, Indonesia",
+      "lat": 1.3146,
+      "lon": 127.9534,
+      "severity": 1,
+      "date": "2026-11-28"
+    },
+    {
+      "id": "usgs-us6000ue0a",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Izu Islands, Japan region",
+      "lat": 31.1518,
+      "lon": 140.3307,
+      "severity": 1,
+      "date": "2026-11-27"
     }
   ]
 }
