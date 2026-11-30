@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-11-29T14:17:31.031Z",
-    "count": 8230626177,
+    "asOf": "2026-11-30T16:58:35.022Z",
+    "count": 8230847125,
     "perSecond": 2.3
   },
   "climate": [
@@ -59,264 +59,144 @@
   ],
   "events": [
     {
-      "id": "eonet-EONET_26661",
-      "type": "wildfire",
-      "name": "Wildfire Little Ridge, Highland, Virginia",
-      "place": "",
-      "lat": 38.313617,
-      "lon": -79.791367,
-      "severity": 3,
-      "date": "2026-11-21"
-    },
-    {
-      "id": "eonet-EONET_26572",
-      "type": "wildfire",
-      "name": "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin",
-      "place": "",
-      "lat": 43.0403647,
-      "lon": -88.3992015,
-      "severity": 3,
-      "date": "2026-11-18"
-    },
-    {
-      "id": "eonet-EONET_26571",
-      "type": "wildfire",
-      "name": "Prescribed Fire OAK Compartment 29 RX, Bibb, Alabama",
-      "place": "",
-      "lat": 32.945935,
-      "lon": -87.347136,
-      "severity": 3,
-      "date": "2026-11-18"
-    },
-    {
-      "id": "eonet-EONET_26569",
-      "type": "wildfire",
-      "name": "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
-      "place": "",
-      "lat": 28.762433,
-      "lon": -95.80795,
-      "severity": 3,
-      "date": "2026-11-18"
-    },
-    {
-      "id": "eonet-EONET_26568",
-      "type": "wildfire",
-      "name": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
-      "place": "",
-      "lat": 36.36301667,
-      "lon": -82.7985,
-      "severity": 3,
-      "date": "2026-11-18"
-    },
-    {
-      "id": "eonet-EONET_26575",
-      "type": "wildfire",
-      "name": "Prescribed Fire Elk/Clark Piles RX, Coconino, Arizona",
-      "place": "",
-      "lat": 35.050444,
-      "lon": -111.578139,
-      "severity": 3,
-      "date": "2026-11-16"
-    },
-    {
-      "id": "eonet-EONET_26665",
-      "type": "wildfire",
-      "name": "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana",
-      "place": "",
-      "lat": 47.122717,
-      "lon": -114.752017,
-      "severity": 3,
-      "date": "2026-11-16"
-    },
-    {
-      "id": "eonet-EONET_26573",
-      "type": "wildfire",
-      "name": "Prescribed Fire STEELY MILL RX, El Dorado, California",
-      "place": "",
-      "lat": 38.619383,
-      "lon": -120.50025,
-      "severity": 3,
-      "date": "2026-11-16"
-    },
-    {
-      "id": "eonet-EONET_26464",
-      "type": "wildfire",
-      "name": "Wildfire 201W, Perry, Mississippi",
-      "place": "",
-      "lat": 31.119783,
-      "lon": -89.079783,
-      "severity": 3,
-      "date": "2026-11-13"
-    },
-    {
-      "id": "eonet-EONET_26468",
-      "type": "wildfire",
-      "name": "Prescribed Fire Holly Springs 119-1 &amp; 84-2 RX, Lafayette, Mississippi",
-      "place": "",
-      "lat": 34.49329,
-      "lon": -89.421184,
-      "severity": 3,
-      "date": "2026-11-12"
-    },
-    {
-      "id": "eonet-EONET_26467",
-      "type": "wildfire",
-      "name": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
-      "place": "",
-      "lat": 48.402056,
-      "lon": -117.533129,
-      "severity": 3,
-      "date": "2026-11-12"
-    },
-    {
-      "id": "eonet-EONET_26576",
-      "type": "wildfire",
-      "name": "Prescribed Fire TSK Compartment 6 RX, Macon, Alabama",
-      "place": "",
-      "lat": 32.446972,
-      "lon": -85.653222,
-      "severity": 3,
-      "date": "2026-11-11"
-    },
-    {
-      "id": "eonet-EONET_26332",
-      "type": "wildfire",
-      "name": "Prescribed Fire Bienville CPT 29 Sub 2 RX, Scott, Mississippi",
-      "place": "",
-      "lat": 32.425,
-      "lon": -89.5974,
-      "severity": 3,
-      "date": "2026-11-11"
-    },
-    {
-      "id": "eonet-EONET_26577",
-      "type": "wildfire",
-      "name": "Prescribed Fire Strawberry RX, Wasatch, Utah",
-      "place": "",
-      "lat": 40.31,
-      "lon": -111.2668,
-      "severity": 3,
-      "date": "2026-11-10"
-    },
-    {
-      "id": "eonet-EONET_26333",
-      "type": "wildfire",
-      "name": "Prescribed Fire Compartment 170 RX, Greene, Georgia",
-      "place": "",
-      "lat": 33.747313,
-      "lon": -83.259363,
-      "severity": 3,
-      "date": "2026-11-09"
-    },
-    {
-      "id": "usgs-us6000ue8i",
+      "id": "usgs-us6000uee5",
       "type": "earthquake",
-      "name": "M5.4 earthquake",
-      "place": "Tobelo, Indonesia",
-      "lat": 2.734,
-      "lon": 126.851,
-      "severity": 2,
-      "date": "2026-11-29"
+      "name": "M7.4 earthquake",
+      "place": "Attu Station, Alaska",
+      "lat": 51.7693,
+      "lon": 177.1494,
+      "severity": 5,
+      "date": "2026-11-30"
     },
     {
-      "id": "usgs-us6000uea9",
+      "id": "usgs-us6000uei4",
+      "type": "earthquake",
+      "name": "M6.8 earthquake",
+      "place": "Nuevo México, Mexico",
+      "lat": 16.4862,
+      "lon": -93.5133,
+      "severity": 4,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "usgs-us6000uegc",
+      "type": "earthquake",
+      "name": "M5.2 earthquake",
+      "place": "Kermadec Islands region",
+      "lat": -28.1181,
+      "lon": -178.1296,
+      "severity": 2,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "usgs-us6000uehk",
       "type": "earthquake",
       "name": "M5.3 earthquake",
-      "place": "central Mid-Atlantic Ridge",
-      "lat": 8.2395,
-      "lon": -39.5199,
+      "place": "northern Mid-Atlantic Ridge",
+      "lat": 23.8036,
+      "lon": -46.3452,
+      "severity": 2,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "usgs-us6000uecw",
+      "type": "earthquake",
+      "name": "M5.2 earthquake",
+      "place": "Sola, Vanuatu",
+      "lat": -12.8423,
+      "lon": 166.345,
       "severity": 2,
       "date": "2026-11-29"
     },
     {
-      "id": "usgs-us6000ue4w",
-      "type": "earthquake",
-      "name": "M5.5 earthquake",
-      "place": "Hicks Bay, New Zealand",
-      "lat": -35.8894,
-      "lon": 178.3801,
-      "severity": 2,
-      "date": "2026-11-28"
-    },
-    {
-      "id": "usgs-us6000ue96",
+      "id": "usgs-us6000uee1",
       "type": "earthquake",
       "name": "M5.1 earthquake",
-      "place": "Lakatoro, Vanuatu",
-      "lat": -16.7684,
-      "lon": 167.1811,
+      "place": "Thang, India",
+      "lat": 35.598,
+      "lon": 76.535,
       "severity": 1,
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     },
     {
-      "id": "usgs-us6000ue97",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "Naha, Japan",
-      "lat": 26.3381,
-      "lon": 127.3433,
-      "severity": 1,
-      "date": "2026-11-29"
-    },
-    {
-      "id": "usgs-us6000ueaf",
+      "id": "usgs-aka2026xrjakc",
       "type": "earthquake",
       "name": "M4.6 earthquake",
-      "place": "Lae, Papua New Guinea",
-      "lat": -6.3175,
-      "lon": 147.3531,
+      "place": "Karluk, Alaska",
+      "lat": 57.427,
+      "lon": -154.488,
+      "severity": 1,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "usgs-us6000uegm",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Arthurs Point, New Zealand",
+      "lat": -44.4711,
+      "lon": 168.2714,
+      "severity": 1,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "usgs-us6000uehf",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "Isangel, Vanuatu",
+      "lat": -19.0523,
+      "lon": 169.5922,
+      "severity": 1,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "usgs-us6000ueit",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "El Bolsón, Argentina",
+      "lat": -41.7984,
+      "lon": -71.3646,
+      "severity": 1,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "usgs-us6000uej0",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Tiquisate, Guatemala",
+      "lat": 14.1818,
+      "lon": -91.5825,
+      "severity": 1,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "usgs-us6000uec7",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Yelizovo, Russia",
+      "lat": 53.6988,
+      "lon": 158.034,
       "severity": 1,
       "date": "2026-11-29"
     },
     {
-      "id": "usgs-ci41581136",
+      "id": "usgs-us6000ueci",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Bayano, Panama",
+      "lat": 7.5906,
+      "lon": -80.3943,
+      "severity": 1,
+      "date": "2026-11-29"
+    },
+    {
+      "id": "usgs-us6000ued7",
       "type": "earthquake",
       "name": "M5.0 earthquake",
-      "place": "Manhattan Beach, CA",
-      "lat": 33.85717,
-      "lon": -118.45983,
+      "place": "Georgetown, Saint Helena",
+      "lat": -7.6218,
+      "lon": -13.5129,
       "severity": 1,
-      "date": "2026-11-28"
-    },
-    {
-      "id": "usgs-us6000ue69",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Bonin Islands, Japan region",
-      "lat": 26.2373,
-      "lon": 143.6868,
-      "severity": 1,
-      "date": "2026-11-28"
-    },
-    {
-      "id": "usgs-us6000ue6n",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Watson Lake, Canada",
-      "lat": 59.632,
-      "lon": -129.1415,
-      "severity": 1,
-      "date": "2026-11-28"
-    },
-    {
-      "id": "usgs-us6000ue6v",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Ambon, Indonesia",
-      "lat": -3.6774,
-      "lon": 128.2728,
-      "severity": 1,
-      "date": "2026-11-28"
-    },
-    {
-      "id": "usgs-us6000ue7w",
-      "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Sola, Vanuatu",
-      "lat": -13.8795,
-      "lon": 169.4471,
-      "severity": 1,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     }
   ]
 }
