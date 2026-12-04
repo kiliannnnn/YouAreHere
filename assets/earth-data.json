@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-03T05:04:27.293Z",
-    "count": 8231344735,
+    "asOf": "2026-12-04T05:58:46.842Z",
+    "count": 8231550952,
     "perSecond": 2.3
   },
   "climate": [
@@ -169,184 +169,124 @@
       "date": "2026-11-13"
     },
     {
-      "id": "eonet-EONET_26467",
-      "type": "wildfire",
-      "name": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
-      "place": "",
-      "lat": 48.402056,
-      "lon": -117.533129,
-      "severity": 3,
-      "date": "2026-11-12"
+      "id": "usgs-us6000ufjc",
+      "type": "earthquake",
+      "name": "M5.4 earthquake",
+      "place": "Unalaska, Alaska",
+      "lat": 52.7821,
+      "lon": -166.6302,
+      "severity": 2,
+      "date": "2026-12-04"
     },
     {
-      "id": "usgs-us6000uf91",
+      "id": "usgs-us6000ufaf",
       "type": "earthquake",
-      "name": "M5.6 earthquake",
-      "place": "southeast of Easter Island",
-      "lat": -35.7254,
-      "lon": -102.7044,
+      "name": "M5.7 earthquake",
+      "place": "Adak, Alaska",
+      "lat": 51.1625,
+      "lon": 179.7645,
       "severity": 2,
       "date": "2026-12-03"
     },
     {
-      "id": "usgs-us6000uezw",
+      "id": "usgs-us6000ufaj",
       "type": "earthquake",
       "name": "M5.3 earthquake",
-      "place": "Isangel, Vanuatu",
-      "lat": -18.8952,
-      "lon": 169.3106,
+      "place": "Ende, Indonesia",
+      "lat": -8.3127,
+      "lon": 121.4202,
       "severity": 2,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "id": "usgs-us6000uf17",
+      "id": "usgs-us6000ufap",
       "type": "earthquake",
-      "name": "M5.2 earthquake",
-      "place": "Severo-Kuril’sk, Russia",
-      "lat": 50.3578,
-      "lon": 156.4191,
+      "name": "M5.4 earthquake",
+      "place": "Tosya, Turkey",
+      "lat": 40.9149,
+      "lon": 34.2592,
       "severity": 2,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "id": "usgs-us6000uf3p",
+      "id": "usgs-us6000ufj9",
       "type": "earthquake",
-      "name": "M5.2 earthquake",
-      "place": "Tobelo, Indonesia",
-      "lat": 2.9102,
-      "lon": 127.0155,
-      "severity": 2,
-      "date": "2026-12-02"
+      "name": "M4.8 earthquake",
+      "place": "Hihifo, Tonga",
+      "lat": -15.4047,
+      "lon": -172.8242,
+      "severity": 1,
+      "date": "2026-12-04"
     },
     {
-      "id": "usgs-us6000uf8t",
+      "id": "usgs-us6000ufa2",
       "type": "earthquake",
       "name": "M4.9 earthquake",
-      "place": "Eimeo, Australia",
-      "lat": -20.6352,
-      "lon": 149.3496,
+      "place": "Mariana Islands region",
+      "lat": 21.374,
+      "lon": 145.3169,
       "severity": 1,
       "date": "2026-12-03"
     },
     {
-      "id": "usgs-aka2026xvdqji",
+      "id": "usgs-us6000ufa4",
       "type": "earthquake",
       "name": "M4.8 earthquake",
-      "place": "Point MacKenzie, Alaska",
-      "lat": 61.414,
-      "lon": -150.122,
+      "place": "Puerto Madero, Mexico",
+      "lat": 14.1947,
+      "lon": -93.6753,
       "severity": 1,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "id": "usgs-us6000uf01",
+      "id": "usgs-us6000ufb4",
       "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Adak, Alaska",
-      "lat": 51.0404,
-      "lon": 179.8062,
+      "name": "M4.7 earthquake",
+      "place": "northern Mid-Atlantic Ridge",
+      "lat": 45.655,
+      "lon": -27.7795,
       "severity": 1,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "id": "usgs-us6000uf0v",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Kuril’sk, Russia",
-      "lat": 45.3331,
-      "lon": 150.7488,
-      "severity": 1,
-      "date": "2026-12-02"
-    },
-    {
-      "id": "usgs-us6000uf0z",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Ternate, Indonesia",
-      "lat": 1.2493,
-      "lon": 126.7949,
-      "severity": 1,
-      "date": "2026-12-02"
-    },
-    {
-      "id": "usgs-us6000uf1n",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "Pariaman, Indonesia",
-      "lat": -0.6007,
-      "lon": 99.9295,
-      "severity": 1,
-      "date": "2026-12-02"
-    },
-    {
-      "id": "usgs-aka2026xvywrc",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Chickaloon, Alaska",
-      "lat": 62.367,
-      "lon": -148.29,
-      "severity": 1,
-      "date": "2026-12-02"
-    },
-    {
-      "id": "usgs-us6000uf4e",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "West Chile Rise",
-      "lat": -36.3028,
-      "lon": -97.5884,
-      "severity": 1,
-      "date": "2026-12-02"
-    },
-    {
-      "id": "usgs-us6000uf4v",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "Mulatupo, Panama",
-      "lat": 8.6766,
-      "lon": -77.7057,
-      "severity": 1,
-      "date": "2026-12-02"
-    },
-    {
-      "id": "usgs-us6000uf4y",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "southern Mid-Atlantic Ridge",
-      "lat": -32.2998,
-      "lon": -13.9397,
-      "severity": 1,
-      "date": "2026-12-02"
-    },
-    {
-      "id": "usgs-us6000uf5f",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "‘Ohonua, Tonga",
-      "lat": -22.7181,
-      "lon": -175.6087,
-      "severity": 1,
-      "date": "2026-12-02"
-    },
-    {
-      "id": "usgs-us6000uf6s",
+      "id": "usgs-us6000ufbh",
       "type": "earthquake",
       "name": "M4.9 earthquake",
-      "place": "Adak, Alaska",
-      "lat": 51.4456,
-      "lon": -179.9988,
+      "place": "Tonga region",
+      "lat": -17.2074,
+      "lon": -171.0645,
       "severity": 1,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "id": "usgs-us6000uf7v",
+      "id": "usgs-us6000ufdw",
       "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "south of the Kermadec Islands",
-      "lat": -32.9918,
-      "lon": -179.7805,
+      "name": "M5.0 earthquake",
+      "place": "Tonosí, Panama",
+      "lat": 7.4212,
+      "lon": -80.5021,
       "severity": 1,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
+    },
+    {
+      "id": "usgs-us6000ufem",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Buala, Solomon Islands",
+      "lat": -8.4302,
+      "lon": 158.9999,
+      "severity": 1,
+      "date": "2026-12-03"
+    },
+    {
+      "id": "usgs-us6000ufg9",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "Attu Station, Alaska",
+      "lat": 51.6909,
+      "lon": 176.7539,
+      "severity": 1,
+      "date": "2026-12-03"
     }
   ]
 }
