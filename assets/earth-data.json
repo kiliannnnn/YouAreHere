@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-04T05:58:46.842Z",
-    "count": 8231550952,
+    "asOf": "2026-12-05T14:24:52.733Z",
+    "count": 8231819513,
     "perSecond": 2.3
   },
   "climate": [
@@ -59,6 +59,66 @@
   ],
   "events": [
     {
+      "id": "eonet-EONET_26869",
+      "type": "cyclone",
+      "name": "Tropical Cyclone Bertrand",
+      "place": "",
+      "lat": -5,
+      "lon": 86.3,
+      "severity": 3,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "usgs-us6000ufvn",
+      "type": "earthquake",
+      "name": "M6.1 earthquake",
+      "place": "southern East Pacific Rise",
+      "lat": -56.0877,
+      "lon": -124.3657,
+      "severity": 3,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "usgs-us6000ufsm",
+      "type": "earthquake",
+      "name": "M6.4 earthquake",
+      "place": "Fiji region",
+      "lat": -21.8333,
+      "lon": -179.6413,
+      "severity": 3,
+      "date": "2026-12-04"
+    },
+    {
+      "id": "eonet-EONET_26866",
+      "type": "wildfire",
+      "name": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+      "place": "",
+      "lat": 31.0263,
+      "lon": -86.753737,
+      "severity": 3,
+      "date": "2026-12-02"
+    },
+    {
+      "id": "eonet-EONET_26867",
+      "type": "wildfire",
+      "name": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+      "place": "",
+      "lat": 29.156017,
+      "lon": -95.249783,
+      "severity": 3,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "eonet-EONET_26865",
+      "type": "wildfire",
+      "name": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+      "place": "",
+      "lat": 42.936235,
+      "lon": -118.710841,
+      "severity": 3,
+      "date": "2026-12-01"
+    },
+    {
       "id": "eonet-EONET_26791",
       "type": "wildfire",
       "name": "Wildfire Dugger, Cleburne, Alabama",
@@ -109,16 +169,6 @@
       "date": "2026-11-18"
     },
     {
-      "id": "eonet-EONET_26569",
-      "type": "wildfire",
-      "name": "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
-      "place": "",
-      "lat": 28.762433,
-      "lon": -95.80795,
-      "severity": 3,
-      "date": "2026-11-18"
-    },
-    {
       "id": "eonet-EONET_26568",
       "type": "wildfire",
       "name": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
@@ -159,134 +209,104 @@
       "date": "2026-11-16"
     },
     {
-      "id": "eonet-EONET_26464",
-      "type": "wildfire",
-      "name": "Wildfire 201W, Perry, Mississippi",
+      "id": "eonet-EONET_26868",
+      "type": "cyclone",
+      "name": "Tropical Cyclone Xavier",
       "place": "",
-      "lat": 31.119783,
-      "lon": -89.079783,
-      "severity": 3,
-      "date": "2026-11-13"
-    },
-    {
-      "id": "usgs-us6000ufjc",
-      "type": "earthquake",
-      "name": "M5.4 earthquake",
-      "place": "Unalaska, Alaska",
-      "lat": 52.7821,
-      "lon": -166.6302,
+      "lat": -11,
+      "lon": 169,
       "severity": 2,
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ufaf",
+      "id": "usgs-us6000ufui",
       "type": "earthquake",
-      "name": "M5.7 earthquake",
-      "place": "Adak, Alaska",
-      "lat": 51.1625,
-      "lon": 179.7645,
-      "severity": 2,
-      "date": "2026-12-03"
-    },
-    {
-      "id": "usgs-us6000ufaj",
-      "type": "earthquake",
-      "name": "M5.3 earthquake",
-      "place": "Ende, Indonesia",
-      "lat": -8.3127,
-      "lon": 121.4202,
-      "severity": 2,
-      "date": "2026-12-03"
-    },
-    {
-      "id": "usgs-us6000ufap",
-      "type": "earthquake",
-      "name": "M5.4 earthquake",
-      "place": "Tosya, Turkey",
-      "lat": 40.9149,
-      "lon": 34.2592,
-      "severity": 2,
-      "date": "2026-12-03"
-    },
-    {
-      "id": "usgs-us6000ufj9",
-      "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Hihifo, Tonga",
-      "lat": -15.4047,
-      "lon": -172.8242,
+      "name": "M4.5 earthquake",
+      "place": "Severo-Kuril’sk, Russia",
+      "lat": 49.9926,
+      "lon": 155.9043,
       "severity": 1,
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ufa2",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Mariana Islands region",
-      "lat": 21.374,
-      "lon": 145.3169,
-      "severity": 1,
-      "date": "2026-12-03"
-    },
-    {
-      "id": "usgs-us6000ufa4",
-      "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Puerto Madero, Mexico",
-      "lat": 14.1947,
-      "lon": -93.6753,
-      "severity": 1,
-      "date": "2026-12-03"
-    },
-    {
-      "id": "usgs-us6000ufb4",
+      "id": "usgs-us6000ufuw",
       "type": "earthquake",
       "name": "M4.7 earthquake",
-      "place": "northern Mid-Atlantic Ridge",
-      "lat": 45.655,
-      "lon": -27.7795,
+      "place": "Lospalos, Timor Leste",
+      "lat": -8.2088,
+      "lon": 129.0866,
       "severity": 1,
-      "date": "2026-12-03"
+      "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ufbh",
+      "id": "usgs-us6000ufuz",
       "type": "earthquake",
       "name": "M4.9 earthquake",
-      "place": "Tonga region",
-      "lat": -17.2074,
-      "lon": -171.0645,
+      "place": "Pangai, Tonga",
+      "lat": -20.1677,
+      "lon": -173.7192,
       "severity": 1,
-      "date": "2026-12-03"
+      "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ufdw",
+      "id": "usgs-us6000ufwi",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Palora, Ecuador",
+      "lat": -1.7153,
+      "lon": -78.172,
+      "severity": 1,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "usgs-us6000ufwp",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "South Sandwich Islands region",
+      "lat": -58.0161,
+      "lon": -26.1258,
+      "severity": 1,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "usgs-us6000ufwu",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "San Mateo del Mar, Mexico",
+      "lat": 15.863,
+      "lon": -94.8575,
+      "severity": 1,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "usgs-us6000ufx5",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Tocopilla, Chile",
+      "lat": -21.605,
+      "lon": -70.0729,
+      "severity": 1,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "usgs-us6000ufxa",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "Ozernovskiy, Russia",
+      "lat": 50.8727,
+      "lon": 157.6904,
+      "severity": 1,
+      "date": "2026-12-05"
+    },
+    {
+      "id": "usgs-us6000ufpy",
       "type": "earthquake",
       "name": "M5.0 earthquake",
-      "place": "Tonosí, Panama",
-      "lat": 7.4212,
-      "lon": -80.5021,
+      "place": "Prince Edward Islands region",
+      "lat": -43.8307,
+      "lon": 41.571,
       "severity": 1,
-      "date": "2026-12-03"
-    },
-    {
-      "id": "usgs-us6000ufem",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Buala, Solomon Islands",
-      "lat": -8.4302,
-      "lon": 158.9999,
-      "severity": 1,
-      "date": "2026-12-03"
-    },
-    {
-      "id": "usgs-us6000ufg9",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Attu Station, Alaska",
-      "lat": 51.6909,
-      "lon": 176.7539,
-      "severity": 1,
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     }
   ]
 }
