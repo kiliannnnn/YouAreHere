@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-05T14:24:52.733Z",
-    "count": 8231819513,
+    "asOf": "2026-12-06T14:27:10.990Z",
+    "count": 8232018551,
     "perSecond": 2.3
   },
   "climate": [
@@ -63,30 +63,10 @@
       "type": "cyclone",
       "name": "Tropical Cyclone Bertrand",
       "place": "",
-      "lat": -5,
-      "lon": 86.3,
+      "lat": -5.1,
+      "lon": 84.2,
       "severity": 3,
-      "date": "2026-12-05"
-    },
-    {
-      "id": "usgs-us6000ufvn",
-      "type": "earthquake",
-      "name": "M6.1 earthquake",
-      "place": "southern East Pacific Rise",
-      "lat": -56.0877,
-      "lon": -124.3657,
-      "severity": 3,
-      "date": "2026-12-05"
-    },
-    {
-      "id": "usgs-us6000ufsm",
-      "type": "earthquake",
-      "name": "M6.4 earthquake",
-      "place": "Fiji region",
-      "lat": -21.8333,
-      "lon": -179.6413,
-      "severity": 3,
-      "date": "2026-12-04"
+      "date": "2026-12-06"
     },
     {
       "id": "eonet-EONET_26866",
@@ -209,6 +189,36 @@
       "date": "2026-11-16"
     },
     {
+      "id": "usgs-us6000ug1q",
+      "type": "earthquake",
+      "name": "M5.6 earthquake",
+      "place": "Bangkalan, Indonesia",
+      "lat": -6.1264,
+      "lon": 113.084,
+      "severity": 2,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "usgs-us6000ug3j",
+      "type": "earthquake",
+      "name": "M5.6 earthquake",
+      "place": "D'Entrecasteaux Islands region",
+      "lat": -9.8918,
+      "lon": 154.1799,
+      "severity": 2,
+      "date": "2026-12-06"
+    },
+    {
+      "id": "usgs-us6000ug3n",
+      "type": "earthquake",
+      "name": "M5.2 earthquake",
+      "place": "Tadine, New Caledonia",
+      "lat": -22.0207,
+      "lon": 170.2432,
+      "severity": 2,
+      "date": "2026-12-06"
+    },
+    {
       "id": "eonet-EONET_26868",
       "type": "cyclone",
       "name": "Tropical Cyclone Xavier",
@@ -219,94 +229,74 @@
       "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ufui",
+      "id": "usgs-us6000ug2p",
       "type": "earthquake",
       "name": "M4.5 earthquake",
-      "place": "Severo-Kuril’sk, Russia",
-      "lat": 49.9926,
-      "lon": 155.9043,
+      "place": "Baukau, Timor Leste",
+      "lat": -7.5563,
+      "lon": 126.4171,
       "severity": 1,
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     {
-      "id": "usgs-us6000ufuw",
+      "id": "usgs-us6000ug3a",
       "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Lospalos, Timor Leste",
-      "lat": -8.2088,
-      "lon": 129.0866,
+      "name": "M4.8 earthquake",
+      "place": "Fiji region",
+      "lat": -21.7993,
+      "lon": -179.8082,
       "severity": 1,
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     {
-      "id": "usgs-us6000ufuz",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Pangai, Tonga",
-      "lat": -20.1677,
-      "lon": -173.7192,
-      "severity": 1,
-      "date": "2026-12-05"
-    },
-    {
-      "id": "usgs-us6000ufwi",
+      "id": "usgs-us6000ufxr",
       "type": "earthquake",
       "name": "M4.5 earthquake",
-      "place": "Palora, Ecuador",
-      "lat": -1.7153,
-      "lon": -78.172,
+      "place": "Mil’kovo, Russia",
+      "lat": 54.0502,
+      "lon": 159.2687,
       "severity": 1,
       "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ufwp",
+      "id": "usgs-us6000ufz5",
       "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "South Sandwich Islands region",
-      "lat": -58.0161,
-      "lon": -26.1258,
+      "name": "M4.8 earthquake",
+      "place": "south of the Kermadec Islands",
+      "lat": -32.3153,
+      "lon": -178.2411,
       "severity": 1,
       "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ufwu",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "San Mateo del Mar, Mexico",
-      "lat": 15.863,
-      "lon": -94.8575,
-      "severity": 1,
-      "date": "2026-12-05"
-    },
-    {
-      "id": "usgs-us6000ufx5",
+      "id": "usgs-us6000ufzl",
       "type": "earthquake",
       "name": "M4.6 earthquake",
-      "place": "Tocopilla, Chile",
-      "lat": -21.605,
-      "lon": -70.0729,
+      "place": "Tatsugō, Japan",
+      "lat": 29.3134,
+      "lon": 129.9919,
       "severity": 1,
       "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ufxa",
+      "id": "usgs-us6000ug04",
       "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Ozernovskiy, Russia",
-      "lat": 50.8727,
-      "lon": 157.6904,
+      "name": "M4.7 earthquake",
+      "place": "Campo Verde, Peru",
+      "lat": -8.0127,
+      "lon": -75.459,
       "severity": 1,
       "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ufpy",
+      "id": "usgs-us6000ug08",
       "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "Prince Edward Islands region",
-      "lat": -43.8307,
-      "lon": 41.571,
+      "name": "M4.5 earthquake",
+      "place": "Modisi, Indonesia",
+      "lat": -0.0184,
+      "lon": 123.7545,
       "severity": 1,
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     }
   ]
 }
