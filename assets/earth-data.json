@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-07T17:03:31.669Z",
-    "count": 8232238847,
+    "asOf": "2026-12-08T16:46:18.673Z",
+    "count": 8232435191,
     "perSecond": 2.3
   },
   "climate": [
@@ -63,10 +63,10 @@
       "type": "cyclone",
       "name": "Tropical Cyclone Bertrand",
       "place": "",
-      "lat": -4.6,
-      "lon": 83.3,
-      "severity": 4,
-      "date": "2026-12-07"
+      "lat": -6.5,
+      "lon": 81.2,
+      "severity": 5,
+      "date": "2026-12-08"
     },
     {
       "id": "eonet-EONET_26866",
@@ -159,26 +159,6 @@
       "date": "2026-11-18"
     },
     {
-      "id": "eonet-EONET_26573",
-      "type": "wildfire",
-      "name": "Prescribed Fire STEELY MILL RX, El Dorado, California",
-      "place": "",
-      "lat": 38.619383,
-      "lon": -120.50025,
-      "severity": 3,
-      "date": "2026-11-16"
-    },
-    {
-      "id": "usgs-us6000ug4r",
-      "type": "earthquake",
-      "name": "M5.2 earthquake",
-      "place": "Baa, Indonesia",
-      "lat": -10.3308,
-      "lon": 122.7149,
-      "severity": 2,
-      "date": "2026-12-06"
-    },
-    {
       "id": "eonet-EONET_26868",
       "type": "cyclone",
       "name": "Tropical Cyclone Xavier",
@@ -189,154 +169,84 @@
       "date": "2026-12-05"
     },
     {
-      "id": "usgs-us6000ug75",
+      "id": "usgs-us6000ugww",
       "type": "earthquake",
       "name": "M5.0 earthquake",
-      "place": "Santa Ana Huista, Guatemala",
-      "lat": 15.697,
-      "lon": -91.8821,
+      "place": "Labuan Lombok, Indonesia",
+      "lat": -8.3377,
+      "lon": 116.7154,
       "severity": 1,
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
-      "id": "usgs-us6000ug7h",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Levuka, Fiji",
-      "lat": -18.0182,
-      "lon": -178.3234,
-      "severity": 1,
-      "date": "2026-12-07"
-    },
-    {
-      "id": "usgs-us6000ug7p",
-      "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Lata, Solomon Islands",
-      "lat": -11.6247,
-      "lon": 166.1964,
-      "severity": 1,
-      "date": "2026-12-07"
-    },
-    {
-      "id": "usgs-us6000ug86",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Nakashibetsu, Japan",
-      "lat": 43.4193,
-      "lon": 145.057,
-      "severity": 1,
-      "date": "2026-12-07"
-    },
-    {
-      "id": "usgs-us6000ug8f",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Gorontalo, Indonesia",
-      "lat": -0.1038,
-      "lon": 123.1042,
-      "severity": 1,
-      "date": "2026-12-07"
-    },
-    {
-      "id": "usgs-us6000ug99",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Calama, Chile",
-      "lat": -22.1442,
-      "lon": -68.5418,
-      "severity": 1,
-      "date": "2026-12-07"
-    },
-    {
-      "id": "usgs-us6000ug9d",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Port-Olry, Vanuatu",
-      "lat": -13.9821,
-      "lon": 165.8025,
-      "severity": 1,
-      "date": "2026-12-07"
-    },
-    {
-      "id": "usgs-us6000ug9g",
-      "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Madang, Papua New Guinea",
-      "lat": -5.6296,
-      "lon": 146.5922,
-      "severity": 1,
-      "date": "2026-12-07"
-    },
-    {
-      "id": "usgs-us6000ug9i",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Tarragona, Philippines",
-      "lat": 7.0431,
-      "lon": 126.4695,
-      "severity": 1,
-      "date": "2026-12-07"
-    },
-    {
-      "id": "usgs-us6000ug9m",
+      "id": "usgs-us6000ugx6",
       "type": "earthquake",
       "name": "M5.0 earthquake",
-      "place": "Diego de Almagro, Chile",
-      "lat": -25.8565,
-      "lon": -68.8516,
+      "place": "Hihifo, Tonga",
+      "lat": -17.1496,
+      "lon": -172.6446,
       "severity": 1,
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
-      "id": "usgs-us6000ugd1",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Caluula, Somalia",
-      "lat": 13.0959,
-      "lon": 51.0993,
-      "severity": 1,
-      "date": "2026-12-07"
-    },
-    {
-      "id": "usgs-us6000ug4w",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "west of the Galapagos Islands",
-      "lat": 2.1259,
-      "lon": -99.14,
-      "severity": 1,
-      "date": "2026-12-06"
-    },
-    {
-      "id": "usgs-us6000ug59",
+      "id": "usgs-us6000ugxm",
       "type": "earthquake",
       "name": "M4.9 earthquake",
-      "place": "Turpan, China",
-      "lat": 43.2151,
-      "lon": 90.6566,
+      "place": "Sola, Vanuatu",
+      "lat": -12.398,
+      "lon": 166.98,
       "severity": 1,
-      "date": "2026-12-06"
+      "date": "2026-12-08"
     },
     {
-      "id": "usgs-us6000ug5g",
+      "id": "usgs-us6000ugxt",
       "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Vilyuchinsk, Russia",
-      "lat": 52.2657,
-      "lon": 158.6338,
+      "name": "M5.0 earthquake",
+      "place": "Kokopo, Papua New Guinea",
+      "lat": -5.2975,
+      "lon": 151.7435,
       "severity": 1,
-      "date": "2026-12-06"
+      "date": "2026-12-08"
     },
     {
-      "id": "usgs-us6000ug6b",
+      "id": "usgs-us6000ugxw",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "Lospalos, Timor Leste",
+      "lat": -7.4437,
+      "lon": 128.1716,
+      "severity": 1,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "usgs-us6000ugyu",
       "type": "earthquake",
       "name": "M4.6 earthquake",
-      "place": "Cabodiongan, Philippines",
-      "lat": 13.6002,
-      "lon": 125.613,
+      "place": "Neochórion, Greece",
+      "lat": 38.2558,
+      "lon": 21.2933,
       "severity": 1,
-      "date": "2026-12-06"
+      "date": "2026-12-08"
+    },
+    {
+      "id": "usgs-us6000ugyx",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Camargo, Bolivia",
+      "lat": -20.7143,
+      "lon": -65.2931,
+      "severity": 1,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "usgs-us6000ugz7",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Severo-Kuril’sk, Russia",
+      "lat": 49.342,
+      "lon": 155.95,
+      "severity": 1,
+      "date": "2026-12-08"
     }
   ]
 }
