@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-09T18:59:32.800Z",
-    "count": 8232652297,
+    "asOf": "2026-12-10T20:55:31.109Z",
+    "count": 8232867022,
     "perSecond": 2.3
   },
   "climate": [
@@ -63,10 +63,10 @@
       "type": "cyclone",
       "name": "Tropical Cyclone Bertrand",
       "place": "",
-      "lat": -7.5,
-      "lon": 79.6,
-      "severity": 5,
-      "date": "2026-12-09"
+      "lat": -8.3,
+      "lon": 78,
+      "severity": 3,
+      "date": "2026-12-10"
     },
     {
       "id": "eonet-EONET_26866",
@@ -139,184 +139,134 @@
       "date": "2026-11-21"
     },
     {
-      "id": "eonet-EONET_26568",
-      "type": "wildfire",
-      "name": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
-      "place": "",
-      "lat": 36.36301667,
-      "lon": -82.7985,
-      "severity": 3,
-      "date": "2026-11-18"
-    },
-    {
       "id": "eonet-EONET_26968",
       "type": "cyclone",
       "name": "Tropical Cyclone Kaani",
       "place": "",
-      "lat": 1.4,
-      "lon": 78.1,
+      "lat": 1.5,
+      "lon": 74.3,
       "severity": 2,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "id": "usgs-us6000uh77",
+      "id": "usgs-us6000uhdn",
       "type": "earthquake",
-      "name": "M5.3 earthquake",
-      "place": "Tabiauan, Philippines",
-      "lat": 3.8238,
-      "lon": 122.9091,
-      "severity": 2,
-      "date": "2026-12-09"
-    },
-    {
-      "id": "usgs-us6000uh7x",
-      "type": "earthquake",
-      "name": "M5.9 earthquake",
-      "place": "western Indian-Antarctic Ridge",
-      "lat": -48.8764,
-      "lon": 123.7123,
-      "severity": 2,
-      "date": "2026-12-09"
-    },
-    {
-      "id": "usgs-us6000uh2w",
-      "type": "earthquake",
-      "name": "M5.4 earthquake",
-      "place": "Attu Station, Alaska",
-      "lat": 51.4848,
-      "lon": 176.4545,
-      "severity": 2,
-      "date": "2026-12-08"
-    },
-    {
-      "id": "eonet-EONET_26868",
-      "type": "cyclone",
-      "name": "Tropical Cyclone Xavier",
-      "place": "",
-      "lat": -11,
-      "lon": 169,
-      "severity": 2,
-      "date": "2026-12-05"
-    },
-    {
-      "id": "usgs-us6000uh5u",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Güiria, Venezuela",
-      "lat": 10.954,
-      "lon": -62.3746,
+      "name": "M4.5 earthquake",
+      "place": "Kíssamos, Greece",
+      "lat": 35.4048,
+      "lon": 23.7425,
       "severity": 1,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "id": "usgs-us6000uh6v",
+      "id": "usgs-us6000uhe5",
       "type": "earthquake",
       "name": "M5.1 earthquake",
-      "place": "Lae, Papua New Guinea",
-      "lat": -6.9292,
-      "lon": 146.9016,
+      "place": "Hihifo, Tonga",
+      "lat": -15.4948,
+      "lon": -174.8281,
       "severity": 1,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "id": "usgs-us6000uh70",
+      "id": "usgs-us6000uhet",
       "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Tual, Indonesia",
-      "lat": -6.0713,
-      "lon": 131.4254,
+      "name": "M4.9 earthquake",
+      "place": "Port-Olry, Vanuatu",
+      "lat": -13.8232,
+      "lon": 165.3717,
       "severity": 1,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "id": "usgs-us6000uh78",
+      "id": "usgs-us6000uhf7",
       "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Murghob, Tajikistan",
-      "lat": 38.4422,
-      "lon": 75.3141,
+      "name": "M4.9 earthquake",
+      "place": "Attu Station, Alaska",
+      "lat": 51.5729,
+      "lon": 176.5344,
       "severity": 1,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "id": "usgs-us6000uh7f",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Bandar Lampung, Indonesia",
-      "lat": -6.3793,
-      "lon": 104.5226,
-      "severity": 1,
-      "date": "2026-12-09"
-    },
-    {
-      "id": "usgs-us6000uh9k",
+      "id": "usgs-us6000uhgd",
       "type": "earthquake",
       "name": "M4.5 earthquake",
-      "place": "south of the Fiji Islands",
-      "lat": -25.3327,
-      "lon": 179.93,
+      "place": "Levuka, Fiji",
+      "lat": -18.8971,
+      "lon": -178.0828,
       "severity": 1,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "id": "usgs-us6000uh99",
+      "id": "usgs-us6000uhgr",
       "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Calingasta, Argentina",
-      "lat": -31.2547,
-      "lon": -69.199,
+      "name": "M4.9 earthquake",
+      "place": "Gualaquiza, Ecuador",
+      "lat": -3.3682,
+      "lon": -77.5909,
       "severity": 1,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "id": "usgs-us6000uhaa",
+      "id": "usgs-us6000uhhj",
       "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "southeast of the Loyalty Islands",
-      "lat": -22.3683,
-      "lon": 171.0758,
+      "name": "M5.1 earthquake",
+      "place": "Pulau Pulau Tanimbar, Indonesia",
+      "lat": -7.9559,
+      "lon": 130.2902,
       "severity": 1,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "id": "usgs-us6000uhau",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Phek, India",
-      "lat": 25.2015,
-      "lon": 95.0957,
-      "severity": 1,
-      "date": "2026-12-09"
-    },
-    {
-      "id": "usgs-us6000uhb3",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "Trenggalek, Indonesia",
-      "lat": -8.5909,
-      "lon": 111.4983,
-      "severity": 1,
-      "date": "2026-12-09"
-    },
-    {
-      "id": "usgs-us6000uh1e",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Gorontalo, Indonesia",
-      "lat": 0.0628,
-      "lon": 123.6372,
-      "severity": 1,
-      "date": "2026-12-08"
-    },
-    {
-      "id": "usgs-us6000uh2x",
+      "id": "usgs-us6000uhhs",
       "type": "earthquake",
       "name": "M4.7 earthquake",
-      "place": "Carlsberg Ridge",
-      "lat": -2.7085,
-      "lon": 68.659,
+      "place": "San Antonio de los Cobres, Argentina",
+      "lat": -24.0022,
+      "lon": -66.6829,
       "severity": 1,
-      "date": "2026-12-08"
+      "date": "2026-12-10"
+    },
+    {
+      "id": "usgs-us6000uhj2",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Aqqan, China",
+      "lat": 33.8244,
+      "lon": 82.4206,
+      "severity": 1,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "usgs-us6000uhct",
+      "type": "earthquake",
+      "name": "M5.1 earthquake",
+      "place": "Kimbe, Papua New Guinea",
+      "lat": -5.825,
+      "lon": 150.0895,
+      "severity": 1,
+      "date": "2026-12-09"
+    },
+    {
+      "id": "usgs-us6000uhd0",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Pizarro, Colombia",
+      "lat": 4.995,
+      "lon": -77.9126,
+      "severity": 1,
+      "date": "2026-12-09"
+    },
+    {
+      "id": "usgs-us6000uhdh",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "Kermadec Islands, New Zealand",
+      "lat": -30.1991,
+      "lon": -177.4924,
+      "severity": 1,
+      "date": "2026-12-09"
     }
   ]
 }
