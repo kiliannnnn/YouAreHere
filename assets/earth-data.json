@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-10T20:55:31.109Z",
-    "count": 8232867022,
+    "asOf": "2026-12-11T21:59:33.328Z",
+    "count": 8233074579,
     "perSecond": 2.3
   },
   "climate": [
@@ -63,10 +63,30 @@
       "type": "cyclone",
       "name": "Tropical Cyclone Bertrand",
       "place": "",
-      "lat": -8.3,
-      "lon": 78,
+      "lat": -9.9,
+      "lon": 75.1,
+      "severity": 5,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "eonet-EONET_27005",
+      "type": "wildfire",
+      "name": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+      "place": "",
+      "lat": 48.808126,
+      "lon": -117.531232,
       "severity": 3,
-      "date": "2026-12-10"
+      "date": "2026-12-08"
+    },
+    {
+      "id": "eonet-EONET_27006",
+      "type": "wildfire",
+      "name": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+      "place": "",
+      "lat": 29.15425,
+      "lon": -95.2637,
+      "severity": 3,
+      "date": "2026-12-07"
     },
     {
       "id": "eonet-EONET_26866",
@@ -79,14 +99,14 @@
       "date": "2026-12-02"
     },
     {
-      "id": "eonet-EONET_26867",
+      "id": "eonet-EONET_27009",
       "type": "wildfire",
-      "name": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+      "name": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
       "place": "",
-      "lat": 29.156017,
-      "lon": -95.249783,
+      "lat": 37.0913,
+      "lon": -83.505467,
       "severity": 3,
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
       "id": "eonet-EONET_26865",
@@ -143,130 +163,150 @@
       "type": "cyclone",
       "name": "Tropical Cyclone Kaani",
       "place": "",
-      "lat": 1.5,
-      "lon": 74.3,
+      "lat": 2.3,
+      "lon": 72.8,
       "severity": 2,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "id": "usgs-us6000uhdn",
+      "id": "usgs-aka2026yltogv",
+      "type": "earthquake",
+      "name": "M5.2 earthquake",
+      "place": "Minto, Alaska",
+      "lat": 65.228,
+      "lon": -149.4,
+      "severity": 2,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "eonet-EONET_27010",
+      "type": "volcano",
+      "name": "Karangtang Volcano, Indonesia",
+      "place": "",
+      "lat": 2.781,
+      "lon": 125.407,
+      "severity": 2,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "eonet-EONET_27068",
+      "type": "volcano",
+      "name": "Yasur Volcano, Vanuatu",
+      "place": "",
+      "lat": -19.532,
+      "lon": 169.447,
+      "severity": 2,
+      "date": "2026-11-30"
+    },
+    {
+      "id": "eonet-EONET_27071",
+      "type": "volcano",
+      "name": "Krakatau Volcano, Indonesia",
+      "place": "",
+      "lat": -6.1009,
+      "lon": 105.4233,
+      "severity": 2,
+      "date": "2026-11-25"
+    },
+    {
+      "id": "usgs-us7000u5i7",
       "type": "earthquake",
       "name": "M4.5 earthquake",
-      "place": "Kíssamos, Greece",
-      "lat": 35.4048,
-      "lon": 23.7425,
+      "place": "Kuril Islands",
+      "lat": 46.2334,
+      "lon": 153.2088,
       "severity": 1,
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "id": "usgs-us6000uhe5",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Hihifo, Tonga",
-      "lat": -15.4948,
-      "lon": -174.8281,
-      "severity": 1,
-      "date": "2026-12-10"
-    },
-    {
-      "id": "usgs-us6000uhet",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Port-Olry, Vanuatu",
-      "lat": -13.8232,
-      "lon": 165.3717,
-      "severity": 1,
-      "date": "2026-12-10"
-    },
-    {
-      "id": "usgs-us6000uhf7",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Attu Station, Alaska",
-      "lat": 51.5729,
-      "lon": 176.5344,
-      "severity": 1,
-      "date": "2026-12-10"
-    },
-    {
-      "id": "usgs-us6000uhgd",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Levuka, Fiji",
-      "lat": -18.8971,
-      "lon": -178.0828,
-      "severity": 1,
-      "date": "2026-12-10"
-    },
-    {
-      "id": "usgs-us6000uhgr",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Gualaquiza, Ecuador",
-      "lat": -3.3682,
-      "lon": -77.5909,
-      "severity": 1,
-      "date": "2026-12-10"
-    },
-    {
-      "id": "usgs-us6000uhhj",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Pulau Pulau Tanimbar, Indonesia",
-      "lat": -7.9559,
-      "lon": 130.2902,
-      "severity": 1,
-      "date": "2026-12-10"
-    },
-    {
-      "id": "usgs-us6000uhhs",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "San Antonio de los Cobres, Argentina",
-      "lat": -24.0022,
-      "lon": -66.6829,
-      "severity": 1,
-      "date": "2026-12-10"
-    },
-    {
-      "id": "usgs-us6000uhj2",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Aqqan, China",
-      "lat": 33.8244,
-      "lon": 82.4206,
-      "severity": 1,
-      "date": "2026-12-10"
-    },
-    {
-      "id": "usgs-us6000uhct",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Kimbe, Papua New Guinea",
-      "lat": -5.825,
-      "lon": 150.0895,
-      "severity": 1,
-      "date": "2026-12-09"
-    },
-    {
-      "id": "usgs-us6000uhd0",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Pizarro, Colombia",
-      "lat": 4.995,
-      "lon": -77.9126,
-      "severity": 1,
-      "date": "2026-12-09"
-    },
-    {
-      "id": "usgs-us6000uhdh",
+      "id": "usgs-us7000u5ic",
       "type": "earthquake",
       "name": "M5.0 earthquake",
-      "place": "Kermadec Islands, New Zealand",
-      "lat": -30.1991,
-      "lon": -177.4924,
+      "place": "Panguna, Papua New Guinea",
+      "lat": -7.0379,
+      "lon": 155.3498,
       "severity": 1,
-      "date": "2026-12-09"
+      "date": "2026-12-11"
+    },
+    {
+      "id": "usgs-us7000u5im",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "south of the Fiji Islands",
+      "lat": -23.8559,
+      "lon": 179.3795,
+      "severity": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "usgs-us7000u5je",
+      "type": "earthquake",
+      "name": "M4.8 earthquake",
+      "place": "Shi Yomi, India",
+      "lat": 28.4659,
+      "lon": 94.5294,
+      "severity": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "usgs-us7000u5k4",
+      "type": "earthquake",
+      "name": "M4.8 earthquake",
+      "place": "Onagawa Chō, Japan",
+      "lat": 38.4865,
+      "lon": 142.0541,
+      "severity": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "usgs-us7000u5ld",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "Mutsu, Japan",
+      "lat": 41.6642,
+      "lon": 141.998,
+      "severity": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "usgs-us7000u5lg",
+      "type": "earthquake",
+      "name": "M5.1 earthquake",
+      "place": "Adak, Alaska",
+      "lat": 51.6345,
+      "lon": 179.9356,
+      "severity": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "usgs-us7000u5ly",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "Tomioka, Japan",
+      "lat": 37.2411,
+      "lon": 142.1856,
+      "severity": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "usgs-us7000u5m4",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "Sarangani, Philippines",
+      "lat": 4.3731,
+      "lon": 125.8271,
+      "severity": 1,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "usgs-us7000u5p8",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Isangel, Vanuatu",
+      "lat": -20.8535,
+      "lon": 169.231,
+      "severity": 1,
+      "date": "2026-12-11"
     }
   ]
 }
