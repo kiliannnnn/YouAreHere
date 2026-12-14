@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-13T19:57:45.579Z",
-    "count": 8233455211,
+    "asOf": "2026-12-14T22:44:14.658Z",
+    "count": 8233676906,
     "perSecond": 2.3
   },
   "climate": [
@@ -63,18 +63,48 @@
       "type": "cyclone",
       "name": "Tropical Cyclone Bertrand",
       "place": "",
-      "lat": -14.5,
-      "lon": 68.3,
+      "lat": -17.3,
+      "lon": 67.6,
       "severity": 4,
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     {
-      "id": "eonet-EONET_27005",
-      "type": "wildfire",
-      "name": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+      "id": "eonet-EONET_27088",
+      "type": "cyclone",
+      "name": "Tropical Cyclone Yani",
       "place": "",
-      "lat": 48.808126,
-      "lon": -117.531232,
+      "lat": -10.5,
+      "lon": -165.4,
+      "severity": 3,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "eonet-EONET_27140",
+      "type": "wildfire",
+      "name": "Wildfire Marsh 2, Yuma, Arizona",
+      "place": "",
+      "lat": 32.871133,
+      "lon": -114.455283,
+      "severity": 3,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "eonet-EONET_27141",
+      "type": "wildfire",
+      "name": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+      "place": "",
+      "lat": 48.41652,
+      "lon": -117.206955,
+      "severity": 3,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "eonet-EONET_27142",
+      "type": "wildfire",
+      "name": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+      "place": "",
+      "lat": 37.509806,
+      "lon": -106.603477,
       "severity": 3,
       "date": "2026-12-08"
     },
@@ -149,24 +179,34 @@
       "date": "2026-11-24"
     },
     {
-      "id": "usgs-aka2026yqpcvr",
+      "id": "usgs-us7000u62m",
       "type": "earthquake",
-      "name": "M5.5 earthquake",
-      "place": "Attu Station, Alaska",
-      "lat": 51.288,
-      "lon": 176.64,
+      "name": "M5.2 earthquake",
+      "place": "Hihifo, Tonga",
+      "lat": -15.6923,
+      "lon": -173.1255,
       "severity": 2,
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     {
-      "id": "usgs-us7000u5ws",
+      "id": "usgs-us7000u63y",
       "type": "earthquake",
-      "name": "M5.3 earthquake",
-      "place": "south of the Fiji Islands",
-      "lat": -25.3125,
-      "lon": 179.7949,
+      "name": "M5.7 earthquake",
+      "place": "Ossora, Russia",
+      "lat": 59.4069,
+      "lon": 163.8266,
       "severity": 2,
-      "date": "2026-12-12"
+      "date": "2026-12-14"
+    },
+    {
+      "id": "usgs-us7000u64g",
+      "type": "earthquake",
+      "name": "M5.2 earthquake",
+      "place": "Vilyuchinsk, Russia",
+      "lat": 52.29,
+      "lon": 159.5108,
+      "severity": 2,
+      "date": "2026-12-14"
     },
     {
       "id": "eonet-EONET_26968",
@@ -209,164 +249,114 @@
       "date": "2026-11-25"
     },
     {
-      "id": "usgs-us7000u5x9",
+      "id": "usgs-us7000u62v",
       "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Ollagüe, Chile",
-      "lat": -21.1518,
-      "lon": -68.6009,
+      "name": "M4.9 earthquake",
+      "place": "South Sandwich Islands region",
+      "lat": -60.3389,
+      "lon": -25.0963,
       "severity": 1,
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     {
-      "id": "usgs-us7000u5xh",
+      "id": "usgs-us7000u639",
       "type": "earthquake",
-      "name": "M5.0 earthquake",
+      "name": "M5.1 earthquake",
+      "place": "Gizo, Solomon Islands",
+      "lat": -7.5759,
+      "lon": 156.0153,
+      "severity": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "usgs-us7000u63f",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "Inhambane, Mozambique",
+      "lat": -23.9656,
+      "lon": 37.7045,
+      "severity": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "usgs-us7000u63h",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Amagi, Japan",
+      "lat": 28.3407,
+      "lon": 128.0916,
+      "severity": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "usgs-us7000u63p",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "San Agustín de Valle Fértil, Argentina",
+      "lat": -30.6321,
+      "lon": -67.9471,
+      "severity": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "usgs-us7000u63r",
+      "type": "earthquake",
+      "name": "M4.8 earthquake",
+      "place": "Tateyama, Japan",
+      "lat": 33.2576,
+      "lon": 140.8369,
+      "severity": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "usgs-us7000u63t",
+      "type": "earthquake",
+      "name": "M4.8 earthquake",
+      "place": "Carlsberg Ridge",
+      "lat": 0.3862,
+      "lon": 67.2315,
+      "severity": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "usgs-us7000u642",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Bima, Indonesia",
+      "lat": -8.2103,
+      "lon": 118.5908,
+      "severity": 1,
+      "date": "2026-12-14"
+    },
+    {
+      "id": "usgs-us7000u64m",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
       "place": "Mariana Islands region",
-      "lat": 21.783,
-      "lon": 143.9904,
+      "lat": 19.6776,
+      "lon": 146.1037,
       "severity": 1,
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     {
-      "id": "usgs-us7000u5xn",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Mendi, Papua New Guinea",
-      "lat": -6.381,
-      "lon": 143.5522,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u5yi",
+      "id": "usgs-us7000u66t",
       "type": "earthquake",
       "name": "M4.5 earthquake",
-      "place": "Amahai, Indonesia",
-      "lat": -4.0636,
-      "lon": 129.1467,
+      "place": "east of the Kuril Islands",
+      "lat": 44.1877,
+      "lon": 152.7548,
       "severity": 1,
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     {
-      "id": "usgs-us7000u5z8",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Merizo Village, Guam",
-      "lat": 12.8571,
-      "lon": 144.2507,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u5za",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Lata, Solomon Islands",
-      "lat": -10.8235,
-      "lon": 165.6932,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u5zg",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "Yigo Village, Guam",
-      "lat": 13.0897,
-      "lon": 146.7936,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u5zs",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Brisas Barra de Suchiate, Mexico",
-      "lat": 13.8559,
-      "lon": -92.98,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u609",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Ovalle, Chile",
-      "lat": -30.6675,
-      "lon": -71.4399,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u60h",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Lospalos, Timor Leste",
-      "lat": -6.5506,
-      "lon": 128.169,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u60k",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Malfa, Italy",
-      "lat": 38.9154,
-      "lon": 14.5833,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u611",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Ōtsuchi, Japan",
-      "lat": 39.4607,
-      "lon": 141.7133,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u612",
+      "id": "usgs-us7000u66z",
       "type": "earthquake",
       "name": "M4.8 earthquake",
-      "place": "Houma, Tonga",
-      "lat": -21.2741,
-      "lon": -176.7433,
+      "place": "Mid-Indian Ridge",
+      "lat": -28.7387,
+      "lon": 74.1516,
       "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u616",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Kimbe, Papua New Guinea",
-      "lat": -6.1878,
-      "lon": 151.2795,
-      "severity": 1,
-      "date": "2026-12-13"
-    },
-    {
-      "id": "usgs-us7000u5wj",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Panguna, Papua New Guinea",
-      "lat": -6.4178,
-      "lon": 155.1248,
-      "severity": 1,
-      "date": "2026-12-12"
-    },
-    {
-      "id": "usgs-us7000u5wn",
-      "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Nikolski, Alaska",
-      "lat": 52.339,
-      "lon": -170.5318,
-      "severity": 1,
-      "date": "2026-12-12"
+      "date": "2026-12-14"
     }
   ]
 }
