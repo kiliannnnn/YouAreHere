@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-14",
+    "updated": "2026-12-16",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-14T22:44:14.658Z",
-    "count": 8233676906,
+    "asOf": "2026-12-16T01:14:39.738Z",
+    "count": 8233896383,
     "perSecond": 2.3
   },
   "climate": [
@@ -58,26 +58,6 @@
     }
   ],
   "events": [
-    {
-      "id": "eonet-EONET_26869",
-      "type": "cyclone",
-      "name": "Tropical Cyclone Bertrand",
-      "place": "",
-      "lat": -17.3,
-      "lon": 67.6,
-      "severity": 4,
-      "date": "2026-12-14"
-    },
-    {
-      "id": "eonet-EONET_27088",
-      "type": "cyclone",
-      "name": "Tropical Cyclone Yani",
-      "place": "",
-      "lat": -10.5,
-      "lon": -165.4,
-      "severity": 3,
-      "date": "2026-12-14"
-    },
     {
       "id": "eonet-EONET_27140",
       "type": "wildfire",
@@ -159,54 +139,64 @@
       "date": "2026-11-25"
     },
     {
-      "id": "eonet-EONET_26793",
-      "type": "wildfire",
-      "name": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
-      "place": "",
-      "lat": 42.8927838,
-      "lon": -88.5082286,
-      "severity": 3,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "eonet-EONET_26792",
-      "type": "wildfire",
-      "name": "Wildfire Bagley, Lafayette, Mississippi",
-      "place": "",
-      "lat": 34.478889,
-      "lon": -89.405333,
-      "severity": 3,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "usgs-us7000u62m",
-      "type": "earthquake",
-      "name": "M5.2 earthquake",
-      "place": "Hihifo, Tonga",
-      "lat": -15.6923,
-      "lon": -173.1255,
-      "severity": 2,
-      "date": "2026-12-14"
-    },
-    {
-      "id": "usgs-us7000u63y",
+      "id": "usgs-us7000u6fx",
       "type": "earthquake",
       "name": "M5.7 earthquake",
-      "place": "Ossora, Russia",
-      "lat": 59.4069,
-      "lon": 163.8266,
+      "place": "Bonin Islands, Japan region",
+      "lat": 27.4429,
+      "lon": 138.9595,
       "severity": 2,
-      "date": "2026-12-14"
+      "date": "2026-12-16"
     },
     {
-      "id": "usgs-us7000u64g",
+      "id": "eonet-EONET_26869",
+      "type": "cyclone",
+      "name": "Tropical Cyclone Bertrand",
+      "place": "",
+      "lat": -20.4,
+      "lon": 67.7,
+      "severity": 2,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "eonet-EONET_27088",
+      "type": "cyclone",
+      "name": "Tropical Cyclone Yani",
+      "place": "",
+      "lat": -11.8,
+      "lon": -165.5,
+      "severity": 2,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u6a3",
+      "type": "earthquake",
+      "name": "M5.3 earthquake",
+      "place": "Ossora, Russia",
+      "lat": 59.3804,
+      "lon": 163.9549,
+      "severity": 2,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u6bw",
       "type": "earthquake",
       "name": "M5.2 earthquake",
-      "place": "Vilyuchinsk, Russia",
-      "lat": 52.29,
-      "lon": 159.5108,
+      "place": "South Sandwich Islands region",
+      "lat": -60.2123,
+      "lon": -27.3185,
       "severity": 2,
-      "date": "2026-12-14"
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u6e1",
+      "type": "earthquake",
+      "name": "M5.3 earthquake",
+      "place": "Norsup, Vanuatu",
+      "lat": -15.9244,
+      "lon": 167.218,
+      "severity": 2,
+      "date": "2026-12-15"
     },
     {
       "id": "eonet-EONET_26968",
@@ -249,114 +239,114 @@
       "date": "2026-11-25"
     },
     {
-      "id": "usgs-us7000u62v",
+      "id": "usgs-us7000u693",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Taira, Japan",
+      "lat": 26.1751,
+      "lon": 129.6835,
+      "severity": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u694",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Sarangani, Philippines",
+      "lat": 5.4061,
+      "lon": 125.3333,
+      "severity": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u69t",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Ternate, Indonesia",
+      "lat": 1.2987,
+      "lon": 126.378,
+      "severity": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u6a6",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Abra Pampa, Argentina",
+      "lat": -22.9821,
+      "lon": -66.6082,
+      "severity": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u6bu",
       "type": "earthquake",
       "name": "M4.9 earthquake",
-      "place": "South Sandwich Islands region",
-      "lat": -60.3389,
-      "lon": -25.0963,
+      "place": "Pagar Alam, Indonesia",
+      "lat": -6.2893,
+      "lon": 102.2964,
       "severity": 1,
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     {
-      "id": "usgs-us7000u639",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Gizo, Solomon Islands",
-      "lat": -7.5759,
-      "lon": 156.0153,
-      "severity": 1,
-      "date": "2026-12-14"
-    },
-    {
-      "id": "usgs-us7000u63f",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Inhambane, Mozambique",
-      "lat": -23.9656,
-      "lon": 37.7045,
-      "severity": 1,
-      "date": "2026-12-14"
-    },
-    {
-      "id": "usgs-us7000u63h",
+      "id": "usgs-us7000u6ca",
       "type": "earthquake",
       "name": "M4.5 earthquake",
-      "place": "Amagi, Japan",
-      "lat": 28.3407,
-      "lon": 128.0916,
+      "place": "Palaióchora, Greece",
+      "lat": 35.2901,
+      "lon": 23.2459,
       "severity": 1,
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     {
-      "id": "usgs-us7000u63p",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "San Agustín de Valle Fértil, Argentina",
-      "lat": -30.6321,
-      "lon": -67.9471,
-      "severity": 1,
-      "date": "2026-12-14"
-    },
-    {
-      "id": "usgs-us7000u63r",
-      "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Tateyama, Japan",
-      "lat": 33.2576,
-      "lon": 140.8369,
-      "severity": 1,
-      "date": "2026-12-14"
-    },
-    {
-      "id": "usgs-us7000u63t",
-      "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Carlsberg Ridge",
-      "lat": 0.3862,
-      "lon": 67.2315,
-      "severity": 1,
-      "date": "2026-12-14"
-    },
-    {
-      "id": "usgs-us7000u642",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Bima, Indonesia",
-      "lat": -8.2103,
-      "lon": 118.5908,
-      "severity": 1,
-      "date": "2026-12-14"
-    },
-    {
-      "id": "usgs-us7000u64m",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Mariana Islands region",
-      "lat": 19.6776,
-      "lon": 146.1037,
-      "severity": 1,
-      "date": "2026-12-14"
-    },
-    {
-      "id": "usgs-us7000u66t",
+      "id": "usgs-us7000u6dj",
       "type": "earthquake",
       "name": "M4.5 earthquake",
-      "place": "east of the Kuril Islands",
-      "lat": 44.1877,
-      "lon": 152.7548,
+      "place": "Boyuibe, Bolivia",
+      "lat": -20.7411,
+      "lon": -62.9573,
       "severity": 1,
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     },
     {
-      "id": "usgs-us7000u66z",
+      "id": "usgs-us7000u6dl",
       "type": "earthquake",
       "name": "M4.8 earthquake",
-      "place": "Mid-Indian Ridge",
-      "lat": -28.7387,
-      "lon": 74.1516,
+      "place": "Bonin Islands, Japan region",
+      "lat": 28.5992,
+      "lon": 142.6265,
       "severity": 1,
-      "date": "2026-12-14"
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u6dw",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Gul’cha, Kyrgyzstan",
+      "lat": 39.6885,
+      "lon": 74.1655,
+      "severity": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u6e5",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Tobelo, Indonesia",
+      "lat": 2.6408,
+      "lon": 127.1355,
+      "severity": 1,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "usgs-us7000u6eh",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Nikolski, Alaska",
+      "lat": 51.8352,
+      "lon": -170.8146,
+      "severity": 1,
+      "date": "2026-12-15"
     }
   ]
 }
