@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-20T10:52:07.350Z",
-    "count": 8234770953,
+    "asOf": "2026-12-21T13:01:31.934Z",
+    "count": 8234987531,
     "perSecond": 2.3
   },
   "climate": [
@@ -149,34 +149,24 @@
       "date": "2026-12-01"
     },
     {
-      "id": "usgs-us7000u7ci",
+      "id": "usgs-us7000u7lg",
       "type": "earthquake",
-      "name": "M5.8 earthquake",
-      "place": "South Sandwich Islands region",
-      "lat": -60.9289,
-      "lon": -23.2279,
-      "severity": 2,
-      "date": "2026-12-20"
-    },
-    {
-      "id": "usgs-us7000u7ea",
-      "type": "earthquake",
-      "name": "M5.4 earthquake",
-      "place": "northern Mid-Atlantic Ridge",
-      "lat": 45.951,
-      "lon": -27.619,
-      "severity": 2,
-      "date": "2026-12-20"
-    },
-    {
-      "id": "usgs-us7000u7bn",
-      "type": "earthquake",
-      "name": "M5.8 earthquake",
+      "name": "M5.3 earthquake",
       "place": "Erciş, Turkey",
-      "lat": 38.91,
-      "lon": 43.7259,
+      "lat": 38.866,
+      "lon": 43.6766,
       "severity": 2,
-      "date": "2026-12-19"
+      "date": "2026-12-21"
+    },
+    {
+      "id": "usgs-us7000u7f6",
+      "type": "earthquake",
+      "name": "M5.2 earthquake",
+      "place": "Neiafu, Tonga",
+      "lat": -17.6194,
+      "lon": -172.5998,
+      "severity": 2,
+      "date": "2026-12-20"
     },
     {
       "id": "eonet-EONET_26869",
@@ -209,154 +199,64 @@
       "date": "2026-12-08"
     },
     {
-      "id": "eonet-EONET_27068",
-      "type": "volcano",
-      "name": "Yasur Volcano, Vanuatu",
-      "place": "",
-      "lat": -19.532,
-      "lon": 169.447,
-      "severity": 2,
-      "date": "2026-11-30"
-    },
-    {
-      "id": "usgs-us7000u7cg",
+      "id": "usgs-us7000u7ic",
       "type": "earthquake",
       "name": "M4.8 earthquake",
-      "place": "Guisa, Cuba",
-      "lat": 19.8674,
-      "lon": -76.6138,
+      "place": "Puerto Villamil, Ecuador",
+      "lat": -0.0743,
+      "lon": -92.0008,
       "severity": 1,
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
-      "id": "usgs-us7000u7d7",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Shūsh, Iran",
-      "lat": 32.0558,
-      "lon": 48.2911,
-      "severity": 1,
-      "date": "2026-12-20"
-    },
-    {
-      "id": "usgs-us7000u7da",
+      "id": "usgs-us7000u7ir",
       "type": "earthquake",
       "name": "M4.9 earthquake",
-      "place": "Southwest Indian Ridge",
-      "lat": -31.247,
-      "lon": 58.4951,
+      "place": "Neiafu, Tonga",
+      "lat": -17.842,
+      "lon": -174.9116,
       "severity": 1,
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
-      "id": "usgs-us7000u7df",
+      "id": "usgs-us7000u7j0",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Finschhafen, Papua New Guinea",
+      "lat": -7.2934,
+      "lon": 147.6117,
+      "severity": 1,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "usgs-us7000u7kb",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "La Cocha, Argentina",
+      "lat": -27.7143,
+      "lon": -65.5325,
+      "severity": 1,
+      "date": "2026-12-21"
+    },
+    {
+      "id": "usgs-us7000u7fl",
       "type": "earthquake",
       "name": "M4.6 earthquake",
-      "place": "Tual, Indonesia",
-      "lat": -5.3676,
-      "lon": 130.3766,
+      "place": "Kūh Sefīd, Iran",
+      "lat": 28.2863,
+      "lon": 57.2327,
       "severity": 1,
       "date": "2026-12-20"
     },
     {
-      "id": "usgs-us7000u7dn",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Corinto, Nicaragua",
-      "lat": 12.4815,
-      "lon": -87.1141,
-      "severity": 1,
-      "date": "2026-12-20"
-    },
-    {
-      "id": "usgs-us7000u7e2",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "southeast of Easter Island",
-      "lat": -36.1957,
-      "lon": -100.3591,
-      "severity": 1,
-      "date": "2026-12-20"
-    },
-    {
-      "id": "usgs-us7000u7e5",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Ternate, Indonesia",
-      "lat": 0.5122,
-      "lon": 126.098,
-      "severity": 1,
-      "date": "2026-12-20"
-    },
-    {
-      "id": "usgs-us7000u7eh",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "southern Mid-Atlantic Ridge",
-      "lat": -43.9571,
-      "lon": -16.2558,
-      "severity": 1,
-      "date": "2026-12-20"
-    },
-    {
-      "id": "usgs-us7000u7ac",
+      "id": "usgs-us7000u7fm",
       "type": "earthquake",
       "name": "M4.5 earthquake",
-      "place": "Jurm, Afghanistan",
-      "lat": 36.46,
-      "lon": 70.8944,
+      "place": "El Aguilar, Argentina",
+      "lat": -23.2648,
+      "lon": -66.6695,
       "severity": 1,
-      "date": "2026-12-19"
-    },
-    {
-      "id": "usgs-us7000u7af",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Levuka, Fiji",
-      "lat": -18.1089,
-      "lon": -177.9005,
-      "severity": 1,
-      "date": "2026-12-19"
-    },
-    {
-      "id": "usgs-us7000u7b4",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Kermadec Islands, New Zealand",
-      "lat": -29.0162,
-      "lon": -178.6966,
-      "severity": 1,
-      "date": "2026-12-19"
-    },
-    {
-      "id": "usgs-us7000u7bi",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Severo-Kuril’sk, Russia",
-      "lat": 49.1678,
-      "lon": 155.1675,
-      "severity": 1,
-      "date": "2026-12-19"
-    },
-    {
-      "id": "usgs-us7000u7bu",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Lata, Solomon Islands",
-      "lat": -11.6288,
-      "lon": 166.0975,
-      "severity": 1,
-      "date": "2026-12-19"
-    },
-    {
-      "id": "usgs-us7000u7bx",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Port-Vila, Vanuatu",
-      "lat": -18.1242,
-      "lon": 167.9554,
-      "severity": 1,
-      "date": "2026-12-19"
+      "date": "2026-12-20"
     }
   ]
 }
