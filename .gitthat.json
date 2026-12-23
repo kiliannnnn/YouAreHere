@@ -9,13 +9,13 @@
   "notes": "Interactive Earth and night-sky visualization project with generated globe, city, and land-mask data.",
   "links": [],
   "status": {
-    "pool": "next",
+    "pool": "parked",
     "updated": "2026-12-23",
-    "commit": "8dd39b538c46e5cd003d20e319d520a6b2f9dac1",
+    "commit": "2ae23940c31f562e8600fedc0972b0dedf839950",
     "targets": [
       {
         "kind": "website",
-        "stage": "building",
+        "stage": "shipped",
         "next": "Continue the Earth visualization and data pipeline."
       }
     ]
