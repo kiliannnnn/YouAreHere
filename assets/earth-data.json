@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-23T12:21:17.795Z",
-    "count": 8235379419,
+    "asOf": "2026-12-24T12:30:57.380Z",
+    "count": 8235579472,
     "perSecond": 2.3
   },
   "climate": [
@@ -59,114 +59,244 @@
   ],
   "events": [
     {
-      "id": "usgs-us7000u7xj",
+      "id": "eonet-EONET_27375",
+      "type": "wildfire",
+      "name": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+      "place": "",
+      "lat": 31.12416667,
+      "lon": -93.79166667,
+      "severity": 3,
+      "date": "2026-12-19"
+    },
+    {
+      "id": "eonet-EONET_27300",
+      "type": "wildfire",
+      "name": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+      "place": "",
+      "lat": 29.098483,
+      "lon": -95.271117,
+      "severity": 3,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "eonet-EONET_27297",
+      "type": "wildfire",
+      "name": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+      "place": "",
+      "lat": 29.692123,
+      "lon": -93.939825,
+      "severity": 3,
+      "date": "2026-12-15"
+    },
+    {
+      "id": "eonet-EONET_27140",
+      "type": "wildfire",
+      "name": "Wildfire Marsh 2, Yuma, Arizona",
+      "place": "",
+      "lat": 32.871133,
+      "lon": -114.455283,
+      "severity": 3,
+      "date": "2026-12-11"
+    },
+    {
+      "id": "eonet-EONET_27141",
+      "type": "wildfire",
+      "name": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+      "place": "",
+      "lat": 48.41652,
+      "lon": -117.206955,
+      "severity": 3,
+      "date": "2026-12-10"
+    },
+    {
+      "id": "eonet-EONET_27142",
+      "type": "wildfire",
+      "name": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+      "place": "",
+      "lat": 37.509806,
+      "lon": -106.603477,
+      "severity": 3,
+      "date": "2026-12-08"
+    },
+    {
+      "id": "eonet-EONET_27295",
+      "type": "wildfire",
+      "name": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
+      "place": "",
+      "lat": 44.140261,
+      "lon": -116.191438,
+      "severity": 3,
+      "date": "2026-12-07"
+    },
+    {
+      "id": "eonet-EONET_27376",
+      "type": "cyclone",
+      "name": "Tropical Cyclone 08P",
+      "place": "",
+      "lat": -14.6,
+      "lon": -149,
+      "severity": 2,
+      "date": "2026-12-24"
+    },
+    {
+      "id": "usgs-us7000u89z",
       "type": "earthquake",
       "name": "M5.4 earthquake",
-      "place": "Akureyri, Iceland",
-      "lat": 64.6137,
-      "lon": -17.7905,
+      "place": "Pacific-Antarctic Ridge",
+      "lat": -56.6385,
+      "lon": -141.7883,
       "severity": 2,
-      "date": "2026-12-22"
+      "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u7y7",
+      "id": "usgs-us7000u83r",
       "type": "earthquake",
-      "name": "M5.2 earthquake",
-      "place": "Hihifo, Tonga",
-      "lat": -17.2391,
-      "lon": -172.1082,
+      "name": "M5.3 earthquake",
+      "place": "South Sandwich Islands region",
+      "lat": -57.7781,
+      "lon": -25.2217,
       "severity": 2,
-      "date": "2026-12-22"
-    },
-    {
-      "id": "usgs-us7000u7zv",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Abra Pampa, Argentina",
-      "lat": -22.3661,
-      "lon": -66.1691,
-      "severity": 1,
       "date": "2026-12-23"
     },
     {
-      "id": "usgs-us7000u804",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "El Cacao, Panama",
-      "lat": 7.406,
-      "lon": -80.3572,
-      "severity": 1,
-      "date": "2026-12-23"
+      "id": "eonet-EONET_27010",
+      "type": "volcano",
+      "name": "Karangtang Volcano, Indonesia",
+      "place": "",
+      "lat": 2.781,
+      "lon": 125.407,
+      "severity": 2,
+      "date": "2026-12-08"
     },
     {
-      "id": "usgs-us7000u81e",
+      "id": "usgs-us7000u88z",
       "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "south of the Fiji Islands",
-      "lat": -23.7772,
-      "lon": 179.9064,
+      "name": "M4.5 earthquake",
+      "place": "Ōzu, Japan",
+      "lat": 33.5463,
+      "lon": 132.461,
       "severity": 1,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u820",
+      "id": "usgs-us7000u890",
       "type": "earthquake",
       "name": "M4.6 earthquake",
-      "place": "La Tirana, Chile",
-      "lat": -20.3034,
-      "lon": -68.7062,
+      "place": "Amahai, Indonesia",
+      "lat": -5.4834,
+      "lon": 129.7653,
       "severity": 1,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u82k",
+      "id": "usgs-us7000u89g",
       "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Okhotsk, Russia",
-      "lat": 59.5424,
-      "lon": 143.6868,
+      "name": "M5.1 earthquake",
+      "place": "Shinmachi, Japan",
+      "lat": 34.6553,
+      "lon": 141.0788,
       "severity": 1,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u7w9",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Kandrian, Papua New Guinea",
-      "lat": -6.5535,
-      "lon": 149.3026,
-      "severity": 1,
-      "date": "2026-12-22"
-    },
-    {
-      "id": "usgs-us7000u7x6",
+      "id": "usgs-us7000u89s",
       "type": "earthquake",
       "name": "M4.8 earthquake",
-      "place": "Agrón, Spain",
-      "lat": 37.0406,
-      "lon": -3.8537,
+      "place": "Netrakona, Bangladesh",
+      "lat": 25.0111,
+      "lon": 90.7791,
       "severity": 1,
-      "date": "2026-12-22"
+      "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u7x8",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Carlsberg Ridge",
-      "lat": -1.3491,
-      "lon": 67.6018,
-      "severity": 1,
-      "date": "2026-12-22"
-    },
-    {
-      "id": "usgs-us7000u7y1",
+      "id": "usgs-us7000u8a6",
       "type": "earthquake",
       "name": "M4.7 earthquake",
-      "place": "Santa Genoveva de Docordó, Colombia",
-      "lat": 3.902,
-      "lon": -78.6952,
+      "place": "Santiago Tepextla, Mexico",
+      "lat": 16.228,
+      "lon": -98.5026,
       "severity": 1,
-      "date": "2026-12-22"
+      "date": "2026-12-24"
+    },
+    {
+      "id": "usgs-us7000u8ac",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Puerto Ocopa, Peru",
+      "lat": -10.7401,
+      "lon": -73.6635,
+      "severity": 1,
+      "date": "2026-12-24"
+    },
+    {
+      "id": "usgs-us7000u82u",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "north of Svalbard",
+      "lat": 86.0119,
+      "lon": 29.3635,
+      "severity": 1,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "usgs-us7000u82x",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "south of the Fiji Islands",
+      "lat": -26.1277,
+      "lon": 178.5877,
+      "severity": 1,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "usgs-us7000u837",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "Southwest Indian Ridge",
+      "lat": -31.2604,
+      "lon": 58.4561,
+      "severity": 1,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "usgs-us7000u83i",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "Copiapó, Chile",
+      "lat": -27.9537,
+      "lon": -70.026,
+      "severity": 1,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "usgs-us7000u85u",
+      "type": "earthquake",
+      "name": "M5.1 earthquake",
+      "place": "Kokopo, Papua New Guinea",
+      "lat": -5.4651,
+      "lon": 152.2608,
+      "severity": 1,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "usgs-us7000u87a",
+      "type": "earthquake",
+      "name": "M4.8 earthquake",
+      "place": "Kermadec Islands, New Zealand",
+      "lat": -30.1154,
+      "lon": -178.4209,
+      "severity": 1,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "usgs-us7000u87h",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "Port-Olry, Vanuatu",
+      "lat": -14.7592,
+      "lon": 167.0599,
+      "severity": 1,
+      "date": "2026-12-23"
     }
   ]
 }
