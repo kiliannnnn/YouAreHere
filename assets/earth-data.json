@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-24T12:30:57.380Z",
-    "count": 8235579472,
+    "asOf": "2026-12-25T12:16:32.106Z",
+    "count": 8235776202,
     "perSecond": 2.3
   },
   "climate": [
@@ -69,6 +69,16 @@
       "date": "2026-12-19"
     },
     {
+      "id": "eonet-EONET_27421",
+      "type": "wildfire",
+      "name": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+      "place": "",
+      "lat": 38.001956,
+      "lon": -106.524031,
+      "severity": 3,
+      "date": "2026-12-15"
+    },
+    {
       "id": "eonet-EONET_27300",
       "type": "wildfire",
       "name": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
@@ -109,16 +119,6 @@
       "date": "2026-12-10"
     },
     {
-      "id": "eonet-EONET_27142",
-      "type": "wildfire",
-      "name": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
-      "place": "",
-      "lat": 37.509806,
-      "lon": -106.603477,
-      "severity": 3,
-      "date": "2026-12-08"
-    },
-    {
       "id": "eonet-EONET_27295",
       "type": "wildfire",
       "name": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
@@ -133,30 +133,30 @@
       "type": "cyclone",
       "name": "Tropical Cyclone 08P",
       "place": "",
-      "lat": -14.6,
-      "lon": -149,
+      "lat": -14.9,
+      "lon": -148.9,
       "severity": 2,
       "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u89z",
+      "id": "usgs-us7000u8bi",
       "type": "earthquake",
-      "name": "M5.4 earthquake",
-      "place": "Pacific-Antarctic Ridge",
-      "lat": -56.6385,
-      "lon": -141.7883,
+      "name": "M5.2 earthquake",
+      "place": "Tuapejat, Indonesia",
+      "lat": -2.1893,
+      "lon": 98.8987,
       "severity": 2,
       "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u83r",
+      "id": "usgs-us7000u8bk",
       "type": "earthquake",
       "name": "M5.3 earthquake",
-      "place": "South Sandwich Islands region",
-      "lat": -57.7781,
-      "lon": -25.2217,
+      "place": "Pondaguitan, Philippines",
+      "lat": 5.6923,
+      "lon": 126.344,
       "severity": 2,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "id": "eonet-EONET_27010",
@@ -169,134 +169,114 @@
       "date": "2026-12-08"
     },
     {
-      "id": "usgs-us7000u88z",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Ōzu, Japan",
-      "lat": 33.5463,
-      "lon": 132.461,
-      "severity": 1,
-      "date": "2026-12-24"
-    },
-    {
-      "id": "usgs-us7000u890",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Amahai, Indonesia",
-      "lat": -5.4834,
-      "lon": 129.7653,
-      "severity": 1,
-      "date": "2026-12-24"
-    },
-    {
-      "id": "usgs-us7000u89g",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Shinmachi, Japan",
-      "lat": 34.6553,
-      "lon": 141.0788,
-      "severity": 1,
-      "date": "2026-12-24"
-    },
-    {
-      "id": "usgs-us7000u89s",
+      "id": "usgs-us7000u8ek",
       "type": "earthquake",
       "name": "M4.8 earthquake",
-      "place": "Netrakona, Bangladesh",
-      "lat": 25.0111,
-      "lon": 90.7791,
+      "place": "Orkney, South Africa",
+      "lat": -27.0567,
+      "lon": 26.5181,
       "severity": 1,
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
-      "id": "usgs-us7000u8a6",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Santiago Tepextla, Mexico",
-      "lat": 16.228,
-      "lon": -98.5026,
-      "severity": 1,
-      "date": "2026-12-24"
-    },
-    {
-      "id": "usgs-us7000u8ac",
+      "id": "usgs-us7000u8ep",
       "type": "earthquake",
       "name": "M4.5 earthquake",
-      "place": "Puerto Ocopa, Peru",
-      "lat": -10.7401,
-      "lon": -73.6635,
+      "place": "Atocha, Bolivia",
+      "lat": -21.6658,
+      "lon": -66.6767,
       "severity": 1,
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
-      "id": "usgs-us7000u82u",
+      "id": "usgs-us7000u8fv",
+      "type": "earthquake",
+      "name": "M5.1 earthquake",
+      "place": "Gizo, Solomon Islands",
+      "lat": -8.9773,
+      "lon": 158.1527,
+      "severity": 1,
+      "date": "2026-12-25"
+    },
+    {
+      "id": "usgs-us7000u8gw",
       "type": "earthquake",
       "name": "M5.0 earthquake",
-      "place": "north of Svalbard",
-      "lat": 86.0119,
-      "lon": 29.3635,
+      "place": "South Sandwich Islands region",
+      "lat": -56.0527,
+      "lon": -27.7758,
       "severity": 1,
-      "date": "2026-12-23"
+      "date": "2026-12-25"
     },
     {
-      "id": "usgs-us7000u82x",
+      "id": "usgs-us7000u8b6",
       "type": "earthquake",
-      "name": "M4.5 earthquake",
+      "name": "M5.0 earthquake",
       "place": "south of the Fiji Islands",
-      "lat": -26.1277,
-      "lon": 178.5877,
+      "lat": -25.8638,
+      "lon": 179.2782,
       "severity": 1,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u837",
+      "id": "usgs-us7000u8bl",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "San Clemente, Chile",
+      "lat": -35.4832,
+      "lon": -71.3057,
+      "severity": 1,
+      "date": "2026-12-24"
+    },
+    {
+      "id": "usgs-us7000u8bu",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "western Indian-Antarctic Ridge",
+      "lat": -49.758,
+      "lon": 125.5391,
+      "severity": 1,
+      "date": "2026-12-24"
+    },
+    {
+      "id": "usgs-us7000u8c3",
       "type": "earthquake",
       "name": "M5.0 earthquake",
-      "place": "Southwest Indian Ridge",
-      "lat": -31.2604,
-      "lon": 58.4561,
+      "place": "Dharamsala, India",
+      "lat": 32.3667,
+      "lon": 76.39,
       "severity": 1,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u83i",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Copiapó, Chile",
-      "lat": -27.9537,
-      "lon": -70.026,
-      "severity": 1,
-      "date": "2026-12-23"
-    },
-    {
-      "id": "usgs-us7000u85u",
+      "id": "usgs-us7000u8cb",
       "type": "earthquake",
       "name": "M5.1 earthquake",
       "place": "Kokopo, Papua New Guinea",
-      "lat": -5.4651,
-      "lon": 152.2608,
+      "lat": -5.5214,
+      "lon": 152.1982,
       "severity": 1,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
-      "id": "usgs-us7000u87a",
-      "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Kermadec Islands, New Zealand",
-      "lat": -30.1154,
-      "lon": -178.4209,
-      "severity": 1,
-      "date": "2026-12-23"
-    },
-    {
-      "id": "usgs-us7000u87h",
+      "id": "usgs-us7000u8cg",
       "type": "earthquake",
       "name": "M5.0 earthquake",
-      "place": "Port-Olry, Vanuatu",
-      "lat": -14.7592,
-      "lon": 167.0599,
+      "place": "Southwest Indian Ridge",
+      "lat": -31.2808,
+      "lon": 58.4175,
       "severity": 1,
-      "date": "2026-12-23"
+      "date": "2026-12-24"
+    },
+    {
+      "id": "usgs-us7000u8dl",
+      "type": "earthquake",
+      "name": "M4.8 earthquake",
+      "place": "Yamato, Japan",
+      "lat": 35.4465,
+      "lon": 139.4503,
+      "severity": 1,
+      "date": "2026-12-24"
     }
   ]
 }
