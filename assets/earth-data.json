@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-27T11:50:11.712Z",
-    "count": 8236170007,
+    "asOf": "2026-12-28T14:22:42.127Z",
+    "count": 8236389773,
     "perSecond": 2.3
   },
   "climate": [
@@ -129,34 +129,34 @@
       "date": "2026-12-07"
     },
     {
-      "id": "usgs-us7000u8rs",
+      "id": "usgs-us7000u8z1",
       "type": "earthquake",
-      "name": "M5.4 earthquake",
-      "place": "Ambon, Indonesia",
-      "lat": -3.1129,
-      "lon": 127.2231,
+      "name": "M5.6 earthquake",
+      "place": "Levuka, Fiji",
+      "lat": -17.9939,
+      "lon": -177.8961,
+      "severity": 2,
+      "date": "2026-12-28"
+    },
+    {
+      "id": "usgs-us7000u8wj",
+      "type": "earthquake",
+      "name": "M5.8 earthquake",
+      "place": "Lorengau, Papua New Guinea",
+      "lat": -3.3174,
+      "lon": 148.6842,
       "severity": 2,
       "date": "2026-12-27"
     },
     {
-      "id": "usgs-us7000u8pf",
-      "type": "earthquake",
-      "name": "M5.5 earthquake",
-      "place": "Baubau, Indonesia",
-      "lat": -6.9537,
-      "lon": 123.4662,
-      "severity": 2,
-      "date": "2026-12-26"
-    },
-    {
-      "id": "usgs-us7000u8pv",
+      "id": "usgs-us7000u8wr",
       "type": "earthquake",
       "name": "M5.3 earthquake",
-      "place": "South Sandwich Islands region",
-      "lat": -58.7072,
-      "lon": -25.5328,
+      "place": "Fry, Greece",
+      "lat": 35.644,
+      "lon": 26.53,
       "severity": 2,
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     {
       "id": "eonet-EONET_27376",
@@ -179,74 +179,74 @@
       "date": "2026-12-08"
     },
     {
-      "id": "usgs-us7000u8r8",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Lospalos, Timor Leste",
-      "lat": -7.3514,
-      "lon": 127.6472,
-      "severity": 1,
-      "date": "2026-12-27"
-    },
-    {
-      "id": "usgs-us7000u8ra",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "Sarangani, Philippines",
-      "lat": 5.326,
-      "lon": 126.5033,
-      "severity": 1,
-      "date": "2026-12-27"
-    },
-    {
-      "id": "usgs-us7000u8rj",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Camiña, Chile",
-      "lat": -19.471,
-      "lon": -69.1896,
-      "severity": 1,
-      "date": "2026-12-27"
-    },
-    {
-      "id": "usgs-us7000u8ry",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Tual, Indonesia",
-      "lat": -6.1334,
-      "lon": 130.6849,
-      "severity": 1,
-      "date": "2026-12-27"
-    },
-    {
-      "id": "usgs-us7000u8sg",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "South Sandwich Islands region",
-      "lat": -60.0381,
-      "lon": -27.9694,
-      "severity": 1,
-      "date": "2026-12-27"
-    },
-    {
-      "id": "usgs-us7000u8nl",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "Diego de Almagro, Chile",
-      "lat": -26.248,
-      "lon": -70.8028,
-      "severity": 1,
-      "date": "2026-12-26"
-    },
-    {
-      "id": "usgs-us7000u8qf",
+      "id": "usgs-us7000u8y2",
       "type": "earthquake",
       "name": "M4.6 earthquake",
-      "place": "Kuril’sk, Russia",
-      "lat": 45.1512,
-      "lon": 151.0622,
+      "place": "Chagos Archipelago region",
+      "lat": -5.3502,
+      "lon": 68.7262,
       "severity": 1,
-      "date": "2026-12-26"
+      "date": "2026-12-28"
+    },
+    {
+      "id": "usgs-us7000u8y8",
+      "type": "earthquake",
+      "name": "M4.6 earthquake",
+      "place": "Apongo, Peru",
+      "lat": -14.0998,
+      "lon": -74.1448,
+      "severity": 1,
+      "date": "2026-12-28"
+    },
+    {
+      "id": "usgs-us7000u8z2",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Coquimbo, Chile",
+      "lat": -29.7404,
+      "lon": -71.4942,
+      "severity": 1,
+      "date": "2026-12-28"
+    },
+    {
+      "id": "usgs-us7000u8zy",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Attu Station, Alaska",
+      "lat": 51.5955,
+      "lon": 176.8934,
+      "severity": 1,
+      "date": "2026-12-28"
+    },
+    {
+      "id": "usgs-us7000u8wa",
+      "type": "earthquake",
+      "name": "M4.7 earthquake",
+      "place": "Banda Sea",
+      "lat": -6.5956,
+      "lon": 129.8352,
+      "severity": 1,
+      "date": "2026-12-27"
+    },
+    {
+      "id": "usgs-us7000u8wk",
+      "type": "earthquake",
+      "name": "M5.1 earthquake",
+      "place": "Merizo Village, Guam",
+      "lat": 12.5296,
+      "lon": 143.6892,
+      "severity": 1,
+      "date": "2026-12-27"
+    },
+    {
+      "id": "usgs-us7000u8wt",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "Ashkāsham, Afghanistan",
+      "lat": 36.5095,
+      "lon": 71.2612,
+      "severity": 1,
+      "date": "2026-12-27"
     }
   ]
 }
