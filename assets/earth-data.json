@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-29T13:34:53.727Z",
-    "count": 8236581896,
+    "asOf": "2026-12-30T12:52:45.768Z",
+    "count": 8236774801,
     "perSecond": 2.3
   },
   "climate": [
@@ -119,14 +119,14 @@
       "date": "2026-12-10"
     },
     {
-      "id": "usgs-us7000u928",
+      "id": "usgs-us7000u97g",
       "type": "earthquake",
       "name": "M5.3 earthquake",
-      "place": "Acajutla, El Salvador",
-      "lat": 12.8949,
-      "lon": -90.1782,
+      "place": "‘Ohonua, Tonga",
+      "lat": -21.3759,
+      "lon": -174.4942,
       "severity": 2,
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
       "id": "eonet-EONET_27376",
@@ -139,84 +139,54 @@
       "date": "2026-12-25"
     },
     {
-      "id": "usgs-us7000u93a",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Southwest Indian Ridge",
-      "lat": -31.2929,
-      "lon": 58.3322,
-      "severity": 1,
-      "date": "2026-12-29"
-    },
-    {
-      "id": "usgs-us7000u94w",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "southern Mid-Atlantic Ridge",
-      "lat": -14.2084,
-      "lon": -13.7961,
-      "severity": 1,
-      "date": "2026-12-29"
-    },
-    {
-      "id": "usgs-us7000u96g",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Cepitá, Colombia",
-      "lat": 6.8046,
-      "lon": -72.9947,
-      "severity": 1,
-      "date": "2026-12-29"
-    },
-    {
-      "id": "usgs-us7000u96k",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Severo-Kuril’sk, Russia",
-      "lat": 49.2113,
-      "lon": 155.5883,
-      "severity": 1,
-      "date": "2026-12-29"
-    },
-    {
-      "id": "usgs-us7000u90m",
-      "type": "earthquake",
-      "name": "M4.9 earthquake",
-      "place": "Fiji region",
-      "lat": -21.0791,
-      "lon": -178.5066,
-      "severity": 1,
-      "date": "2026-12-28"
-    },
-    {
-      "id": "usgs-us7000u91j",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Jurm, Afghanistan",
-      "lat": 36.8105,
-      "lon": 71.0275,
-      "severity": 1,
-      "date": "2026-12-28"
-    },
-    {
-      "id": "usgs-us7000u91t",
+      "id": "usgs-us7000u9ah",
       "type": "earthquake",
       "name": "M5.1 earthquake",
-      "place": "Ternate, Indonesia",
-      "lat": 0.5208,
-      "lon": 126.9013,
+      "place": "Aomori, Japan",
+      "lat": 40.7188,
+      "lon": 140.8193,
       "severity": 1,
-      "date": "2026-12-28"
+      "date": "2026-12-30"
     },
     {
-      "id": "usgs-us7000u921",
+      "id": "usgs-us7000u9an",
       "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Caluula, Somalia",
-      "lat": 13.291,
-      "lon": 50.3283,
+      "name": "M5.0 earthquake",
+      "place": "West Chile Rise",
+      "lat": -40.9735,
+      "lon": -86.1878,
       "severity": 1,
-      "date": "2026-12-28"
+      "date": "2026-12-30"
+    },
+    {
+      "id": "usgs-us7000u9ay",
+      "type": "earthquake",
+      "name": "M5.1 earthquake",
+      "place": "Lata, Solomon Islands",
+      "lat": -11.523,
+      "lon": 165.6935,
+      "severity": 1,
+      "date": "2026-12-30"
+    },
+    {
+      "id": "usgs-us7000u97x",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Bonin Islands, Japan region",
+      "lat": 27.4162,
+      "lon": 142.87,
+      "severity": 1,
+      "date": "2026-12-29"
+    },
+    {
+      "id": "usgs-us7000u99t",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "South Sandwich Islands region",
+      "lat": -60.7182,
+      "lon": -25.9346,
+      "severity": 1,
+      "date": "2026-12-29"
     }
   ]
 }
