@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2026-12-31T13:10:10.642Z",
-    "count": 8236975924,
+    "asOf": "2027-01-01T13:42:04.341Z",
+    "count": 8237179046,
     "perSecond": 2.3
   },
   "climate": [
@@ -59,134 +59,104 @@
   ],
   "events": [
     {
-      "id": "usgs-us7000u9hv",
-      "type": "earthquake",
-      "name": "M6.0 earthquake",
-      "place": "Boyolangu, Indonesia",
-      "lat": -9.4194,
-      "lon": 111.8264,
+      "id": "eonet-EONET_27375",
+      "type": "wildfire",
+      "name": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+      "place": "",
+      "lat": 31.12416667,
+      "lon": -93.79166667,
       "severity": 3,
-      "date": "2026-12-31"
+      "date": "2026-12-19"
     },
     {
-      "id": "usgs-us7000u9f6",
-      "type": "earthquake",
-      "name": "M5.4 earthquake",
-      "place": "Hihifo, Tonga",
-      "lat": -15.3972,
-      "lon": -173.6792,
-      "severity": 2,
-      "date": "2026-12-30"
+      "id": "eonet-EONET_27421",
+      "type": "wildfire",
+      "name": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+      "place": "",
+      "lat": 38.001956,
+      "lon": -106.524031,
+      "severity": 3,
+      "date": "2026-12-15"
     },
     {
-      "id": "usgs-us7000u9hn",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Levuka, Fiji",
-      "lat": -17.9585,
-      "lon": -178.1052,
-      "severity": 1,
-      "date": "2026-12-31"
+      "id": "eonet-EONET_27300",
+      "type": "wildfire",
+      "name": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+      "place": "",
+      "lat": 29.098483,
+      "lon": -95.271117,
+      "severity": 3,
+      "date": "2026-12-15"
     },
     {
-      "id": "usgs-us7000u9hu",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Southwest Indian Ridge",
-      "lat": -31.2906,
-      "lon": 58.3831,
-      "severity": 1,
-      "date": "2026-12-31"
+      "id": "eonet-EONET_27297",
+      "type": "wildfire",
+      "name": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+      "place": "",
+      "lat": 29.692123,
+      "lon": -93.939825,
+      "severity": 3,
+      "date": "2026-12-15"
     },
     {
-      "id": "usgs-us7000u9jb",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Methóni, Greece",
-      "lat": 36.693,
-      "lon": 21.6329,
-      "severity": 1,
-      "date": "2026-12-31"
+      "id": "eonet-EONET_27140",
+      "type": "wildfire",
+      "name": "Wildfire Marsh 2, Yuma, Arizona",
+      "place": "",
+      "lat": 32.871133,
+      "lon": -114.455283,
+      "severity": 3,
+      "date": "2026-12-11"
     },
     {
-      "id": "usgs-us7000u9k0",
-      "type": "earthquake",
-      "name": "M4.7 earthquake",
-      "place": "Flor de Cacao, Mexico",
-      "lat": 16.0463,
-      "lon": -90.2528,
-      "severity": 1,
-      "date": "2026-12-31"
-    },
-    {
-      "id": "usgs-us7000u9kz",
+      "id": "usgs-us7000u9qg",
       "type": "earthquake",
       "name": "M5.1 earthquake",
-      "place": "Biak, Indonesia",
-      "lat": -2.1748,
-      "lon": 138.0829,
+      "place": "Macquarie Island region",
+      "lat": -57.3748,
+      "lon": 157.412,
       "severity": 1,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
-      "id": "usgs-us7000u9d9",
+      "id": "usgs-us7000u9qi",
+      "type": "earthquake",
+      "name": "M5.0 earthquake",
+      "place": "southeast of the Loyalty Islands",
+      "lat": -22.9587,
+      "lon": 172.7618,
+      "severity": 1,
+      "date": "2027-01-01"
+    },
+    {
+      "id": "usgs-us7000u9qv",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Katobu, Indonesia",
+      "lat": -5.5896,
+      "lon": 125.3039,
+      "severity": 1,
+      "date": "2027-01-01"
+    },
+    {
+      "id": "usgs-us7000u9qy",
       "type": "earthquake",
       "name": "M4.6 earthquake",
-      "place": "Cortes, Philippines",
-      "lat": 9.3879,
-      "lon": 126.1867,
+      "place": "Houma, Tonga",
+      "lat": -20.3165,
+      "lon": -177.6007,
       "severity": 1,
-      "date": "2026-12-30"
+      "date": "2027-01-01"
     },
     {
-      "id": "usgs-us7000u9df",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "Palaióchora, Greece",
-      "lat": 34.9781,
-      "lon": 23.6644,
-      "severity": 1,
-      "date": "2026-12-30"
-    },
-    {
-      "id": "usgs-us7000u9ec",
+      "id": "usgs-us7000u9p8",
       "type": "earthquake",
       "name": "M4.8 earthquake",
-      "place": "Neiafu, Tonga",
-      "lat": -17.577,
-      "lon": -172.0961,
+      "place": "Lakatoro, Vanuatu",
+      "lat": -16.8127,
+      "lon": 167.8677,
       "severity": 1,
-      "date": "2026-12-30"
-    },
-    {
-      "id": "usgs-us7000u9ey",
-      "type": "earthquake",
-      "name": "M5.1 earthquake",
-      "place": "South Indian Ocean",
-      "lat": -12.6749,
-      "lon": 88.2862,
-      "severity": 1,
-      "date": "2026-12-30"
-    },
-    {
-      "id": "usgs-us7000u9fb",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Ahuehuepan, Mexico",
-      "lat": 18.0594,
-      "lon": -99.496,
-      "severity": 1,
-      "date": "2026-12-30"
-    },
-    {
-      "id": "usgs-us7000u9fv",
-      "type": "earthquake",
-      "name": "M4.6 earthquake",
-      "place": "central Mid-Atlantic Ridge",
-      "lat": -0.1716,
-      "lon": -18.1903,
-      "severity": 1,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     }
   ]
 }
