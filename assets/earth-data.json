@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Planetary readings",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "source": "USGS · NASA EONET · NASA FIRMS · NOAA · NASA GISTEMP — refreshed daily by GitHub Actions.",
     "note": "Disaster dots warm toward the dominant nearby event hue; severity (1–5) drives the blend."
   },
   "population": {
-    "asOf": "2027-01-01T13:42:04.341Z",
-    "count": 8237179046,
+    "asOf": "2027-01-02T12:16:49.325Z",
+    "count": 8237366001,
     "perSecond": 2.3
   },
   "climate": [
@@ -99,64 +99,114 @@
       "date": "2026-12-15"
     },
     {
-      "id": "eonet-EONET_27140",
-      "type": "wildfire",
-      "name": "Wildfire Marsh 2, Yuma, Arizona",
-      "place": "",
-      "lat": 32.871133,
-      "lon": -114.455283,
-      "severity": 3,
-      "date": "2026-12-11"
+      "id": "usgs-us7000u9t0",
+      "type": "earthquake",
+      "name": "M5.2 earthquake",
+      "place": "Pangai, Tonga",
+      "lat": -20.7776,
+      "lon": -173.8909,
+      "severity": 2,
+      "date": "2027-01-01"
     },
     {
-      "id": "usgs-us7000u9qg",
+      "id": "usgs-us7000u9tn",
+      "type": "earthquake",
+      "name": "M5.4 earthquake",
+      "place": "Kirakira, Solomon Islands",
+      "lat": -10.2383,
+      "lon": 161.2215,
+      "severity": 2,
+      "date": "2027-01-01"
+    },
+    {
+      "id": "usgs-us7000u9uc",
       "type": "earthquake",
       "name": "M5.1 earthquake",
-      "place": "Macquarie Island region",
-      "lat": -57.3748,
-      "lon": 157.412,
+      "place": "Southwest Indian Ridge",
+      "lat": -31.2736,
+      "lon": 58.4697,
       "severity": 1,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
-      "id": "usgs-us7000u9qi",
-      "type": "earthquake",
-      "name": "M5.0 earthquake",
-      "place": "southeast of the Loyalty Islands",
-      "lat": -22.9587,
-      "lon": 172.7618,
-      "severity": 1,
-      "date": "2027-01-01"
-    },
-    {
-      "id": "usgs-us7000u9qv",
-      "type": "earthquake",
-      "name": "M4.5 earthquake",
-      "place": "Katobu, Indonesia",
-      "lat": -5.5896,
-      "lon": 125.3039,
-      "severity": 1,
-      "date": "2027-01-01"
-    },
-    {
-      "id": "usgs-us7000u9qy",
+      "id": "usgs-us7000u9ue",
       "type": "earthquake",
       "name": "M4.6 earthquake",
-      "place": "Houma, Tonga",
-      "lat": -20.3165,
-      "lon": -177.6007,
+      "place": "Burica, Panama",
+      "lat": 6.1973,
+      "lon": -82.7056,
+      "severity": 1,
+      "date": "2027-01-02"
+    },
+    {
+      "id": "usgs-us7000u9v6",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "Pataypampa, Peru",
+      "lat": -14.1954,
+      "lon": -72.7933,
+      "severity": 1,
+      "date": "2027-01-02"
+    },
+    {
+      "id": "usgs-us7000u9si",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "south of the Fiji Islands",
+      "lat": -23.5374,
+      "lon": 179.9625,
       "severity": 1,
       "date": "2027-01-01"
     },
     {
-      "id": "usgs-us7000u9p8",
+      "id": "usgs-us7000u9sx",
       "type": "earthquake",
-      "name": "M4.8 earthquake",
-      "place": "Lakatoro, Vanuatu",
-      "lat": -16.8127,
-      "lon": 167.8677,
+      "name": "M4.5 earthquake",
+      "place": "Vilyuchinsk, Russia",
+      "lat": 52.2598,
+      "lon": 159.2178,
       "severity": 1,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
+    },
+    {
+      "id": "usgs-us7000u9sy",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Coihueco, Chile",
+      "lat": -36.5458,
+      "lon": -71.8433,
+      "severity": 1,
+      "date": "2027-01-01"
+    },
+    {
+      "id": "usgs-us7000u9t8",
+      "type": "earthquake",
+      "name": "M4.5 earthquake",
+      "place": "Piedecuesta, Colombia",
+      "lat": 6.9137,
+      "lon": -73.0178,
+      "severity": 1,
+      "date": "2027-01-01"
+    },
+    {
+      "id": "usgs-us7000u9td",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "Oula Xiuma, China",
+      "lat": 35.4575,
+      "lon": 99.4624,
+      "severity": 1,
+      "date": "2027-01-01"
+    },
+    {
+      "id": "usgs-us7000u9tz",
+      "type": "earthquake",
+      "name": "M4.9 earthquake",
+      "place": "Nanxi, China",
+      "lat": 28.9925,
+      "lon": 105.0858,
+      "severity": 1,
+      "date": "2027-01-01"
     }
   ]
 }
